@@ -75,6 +75,8 @@
 #'   \item \code{"equal"}: Assume the two groups have equal variances.
 #'   \item \code{"unequal"}: Allow the two groups to have different variances. Bayes factors are then approximated by iterative sampling.
 #' }
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 bfpackTTestIndependentSamples <- function(
           data = NULL,
           version = "1",
@@ -114,9 +116,15 @@ bfpackTTestIndependentSamples <- function(
           tablesStandardHypothesesViewBfs = FALSE,
           traceplot = FALSE,
           variables = list(types = list(), value = ""),
-          variances = "equal") {
+          variances = "equal",
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to bfpackTTestIndependentSamples must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("bfpackTTestIndependentSamples has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

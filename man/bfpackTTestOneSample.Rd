@@ -43,7 +43,8 @@ bfpackTTestOneSample(
   tablesStandardHypothesesViewBfs = FALSE,
   traceplot = FALSE,
   variables = list(types = list(), value = ""),
-  variances = "equal"
+  variances = "equal",
+  ...
 )
 }
 \arguments{
@@ -132,6 +133,9 @@ Defaults to \code{FALSE}.}
   \item \code{"equal"}: Assume the two groups have equal variances.
   \item \code{"unequal"}: Allow the two groups to have different variances. Bayes factors are then approximated by iterative sampling.
 }}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 BFpack One Sample t-Test
