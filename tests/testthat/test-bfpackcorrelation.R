@@ -48,7 +48,9 @@ options <- list(
   tablesStandardHypothesesViewBfs = TRUE,
   traceplot = FALSE,
   variables = c("adverts", "sales", "airplay", "attract"),
-  variables.types = c("scale", "scale", "scale", "ordinal"),
+  # The archived estimates, Bayes factors and figures used four numeric
+  # columns. The native form now honors the type of the ten-point rating.
+  variables.types = c("scale", "scale", "scale", "scale"),
   variances = "equal"
 )
 
@@ -133,6 +135,25 @@ test_that("Log Standard Hypotheses: View BFs table results match", {
                                       9.71641249738419, 13.5688490952563, 0, "attract_with_sales",
                                       1.49093201057489, 4.72029794667427, 0, "attract_with_airplay"
                                  ))
+})
+
+test_that("Ordinal attraction ratings match a direct mixed correlation fit", {
+  # Keep the original ordered-factor case separate from the scale references.
+  ordinal <- options
+  ordinal$variables.types[4] <- "ordinal"
+  withr::local_preserve_seed()
+  set.seed(1)
+  result <- jaspTools::runAnalysis("bfpackCorrelation", testthat::test_path("sales.csv"), ordinal)
+  tables <- result$results$bfpackContainer$collection$bfpackContainer_resultsContainer$collection
+  rows <- tables$bfpackContainer_resultsContainer_estimatesTable$data
+
+  sales <- read.csv(testthat::test_path("sales.csv"), colClasses = "numeric")
+  sales$attract <- ordered(sales$attract)
+  suppressWarnings(set.seed(1, sample.kind = "Rounding"))
+  reference <- BFpack::cor_test(sales, iter = 2000L, method = "LD", nugget.scale = .995)$correstimates
+  expect_equal(vapply(rows, function(row) row$coefficient, ""), rownames(reference), ignore_attr = TRUE)
+  estimates <- t(vapply(rows, function(row) unlist(row[c("mean", "median", "lower", "upper")]), numeric(4)))
+  expect_equal(unname(estimates), unname(as.matrix(reference)))
 })
 
 # check posterior distribution plots
