@@ -36,9 +36,8 @@
 # Runs analysis `index` stored in a .jasp file and returns the jaspTools results.
 # `file` is a file name in tests/testthat/jaspfiles/other/ or a full path.
 #
-# Column names are NOT encoded: under jaspTools decodeColNames() is the identity, so hypotheses typed
-# with the original names would never match jaspColumnN. The dataset is typed via
-# encodeOptionsAndDataset() and the original names are restored afterwards.
+# Keep the original column names in the dataset and hypothesis text.
+# runAnalysis() binds column types and encodes the options through the analysis form.
 runJaspFileAnalysis <- function(file, index = 1) {
 
   jaspFile   <- if (file.exists(file)) file else testthat::test_path("jaspfiles", "other", file)
@@ -58,10 +57,6 @@ runJaspFileAnalysis <- function(file, index = 1) {
     column
   })
 
-  encoded <- jaspTools:::encodeOptionsAndDataset(options, dataset)
-  map     <- encoded[["encodingMap"]]
-  names(encoded[["dataset"]]) <- map[["original"]][match(names(encoded[["dataset"]]), map[["encoded"]])]
-
   set.seed(1)
-  jaspTools::runAnalysis(analysis, encoded[["dataset"]], options, encodedDataset = TRUE, view = FALSE)
+  jaspTools::runAnalysis(analysis, dataset, options, view = FALSE)
 }

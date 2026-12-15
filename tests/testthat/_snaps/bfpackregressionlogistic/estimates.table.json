@@ -1,0 +1,93 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "contNormal",
+      "lower": -0.19258596482502935,
+      "mean": 0.14177634731278796,
+      "median": 0.14177634731278796,
+      "upper": 0.4761386594506053
+    },
+    {
+      "coefficient": "contcor1",
+      "lower": -0.14889084445933085,
+      "mean": 0.20456124341670054,
+      "median": 0.20456124341670054,
+      "upper": 0.5580133312927319
+    },
+    {
+      "coefficient": "1|2",
+      "lower": -1.9274828888690843,
+      "mean": -1.4291074279320306,
+      "median": -1.4291074279320306,
+      "upper": -0.930731966994977
+    },
+    {
+      "coefficient": "2|3",
+      "lower": -0.8434604332066445,
+      "mean": -0.4371678673883248,
+      "median": -0.4371678673883248,
+      "upper": -0.03087530157000512
+    },
+    {
+      "coefficient": "3|4",
+      "lower": -0.015223193360324405,
+      "mean": 0.3901928708984981,
+      "median": 0.3901928708984981,
+      "upper": 0.7956089351573206
+    },
+    {
+      "coefficient": "4|5",
+      "lower": 0.8931677353534297,
+      "mean": 1.3900140687278806,
+      "median": 1.3900140687278806,
+      "upper": 1.8868604021023314
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The uncertainty interval is a frequentist confidence interval."
+    }
+  ],
+  "name": "bfpackContainer_resultsContainer_estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "title": "95% CI Lower Bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "title": "95% CI Upper Bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Estimates Table"
+}

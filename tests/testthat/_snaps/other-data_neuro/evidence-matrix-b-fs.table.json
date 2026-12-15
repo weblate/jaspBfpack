@@ -1,0 +1,49 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "H1": 1,
+      "H2": 0.09760160623940174,
+      "hypothesis": "H1"
+    },
+    {
+      "H1": 10.245733021515585,
+      "H2": 1,
+      "hypothesis": "H2"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The BFs are to be interpreted as the hypotheses in rows over the hypotheses in columns."
+    }
+  ],
+  "name": "bfpackContainer_resultsContainer_matrixTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H1",
+        "title": "H1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H2",
+        "title": "H2",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Evidence Matrix (BFs)"
+}

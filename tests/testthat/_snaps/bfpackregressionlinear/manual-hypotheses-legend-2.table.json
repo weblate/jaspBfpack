@@ -1,0 +1,36 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "adverts=airplay=attract",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "adverts&lt;airplay&lt;attract",
+      "number": "H2"
+    },
+    {
+      "hypothesis": "complement",
+      "number": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Manual Hypotheses Legend"
+}

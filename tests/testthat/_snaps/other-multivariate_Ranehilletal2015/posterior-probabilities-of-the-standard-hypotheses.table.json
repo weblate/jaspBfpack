@@ -1,0 +1,93 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "grphigh_on_powerful",
+      "equal": 1.6754746824057705e-73,
+      "larger": 1,
+      "smaller": 4.6982942636586145e-76
+    },
+    {
+      "coefficient": "grplow_on_powerful",
+      "equal": 1.409800945299959e-61,
+      "larger": 1,
+      "smaller": 4.10233543770364e-64
+    },
+    {
+      "coefficient": "grphigh_on_risk",
+      "equal": 1.1771930679980608e-52,
+      "larger": 1,
+      "smaller": 3.445067030057433e-55
+    },
+    {
+      "coefficient": "grplow_on_risk",
+      "equal": 1.0123774571209917e-53,
+      "larger": 1,
+      "smaller": 3.0115925399061154e-56
+    },
+    {
+      "coefficient": "grphigh_on_testosterone",
+      "equal": 0.8621202473664121,
+      "larger": 0.12705064867814872,
+      "smaller": 0.010829103955439135
+    },
+    {
+      "coefficient": "grplow_on_testosterone",
+      "equal": 0.10472701861346842,
+      "larger": 0.8944359732009256,
+      "smaller": 0.0008370081856059378
+    },
+    {
+      "coefficient": "grphigh_on_cortisol",
+      "equal": 0.9182108470168734,
+      "larger": 0.06751672831870989,
+      "smaller": 0.014272424664416727
+    },
+    {
+      "coefficient": "grplow_on_cortisol",
+      "equal": 0.5798854202793231,
+      "larger": 0.4142595524454035,
+      "smaller": 0.00585502727527336
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Prior probabilities of hypotheses H0, H- and H+: 0.500, 0.250, 0.250"
+    }
+  ],
+  "name": "bfpackContainer_parameterTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "equal",
+        "title": "Pr(H0|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "smaller",
+        "title": "Pr(H-|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "larger",
+        "title": "Pr(H+|Data)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Probabilities of the Standard Hypotheses"
+}

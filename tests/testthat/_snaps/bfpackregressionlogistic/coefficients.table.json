@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "(Intercept)",
+      "lower": -0.7275433886722564,
+      "mean": -0.29855486586375507,
+      "median": -0.29855486586375507,
+      "upper": 0.13043365694474618
+    },
+    {
+      "coefficient": "contNormal",
+      "lower": -0.4979265960401278,
+      "mean": -0.06686970112219276,
+      "median": -0.06686970112219276,
+      "upper": 0.3641871937957422
+    },
+    {
+      "coefficient": "contcor1",
+      "lower": -0.8916607799646219,
+      "mean": -0.4369932452102537,
+      "median": -0.4369932452102537,
+      "upper": 0.017674289544114485
+    },
+    {
+      "coefficient": "contNormal:contcor1",
+      "lower": -0.913811579222416,
+      "mean": -0.41481849672608156,
+      "median": -0.41481849672608156,
+      "upper": 0.08417458577025283
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The uncertainty interval is a frequentist confidence interval."
+    }
+  ],
+  "name": "bfpackContainer_resultsContainer_estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "title": "95% CI Lower Bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "title": "95% CI Upper Bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Estimates Table"
+}

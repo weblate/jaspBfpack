@@ -1,0 +1,72 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "X1_with_Y",
+      "lower": 0.07444203544071618,
+      "mean": 0.5492386313854826,
+      "median": 0.5795262086596117,
+      "upper": 0.8497257158733256
+    },
+    {
+      "coefficient": "X2_with_Y",
+      "lower": -0.5297890164814631,
+      "mean": -0.0060954828010655005,
+      "median": -0.00609642982926693,
+      "upper": 0.5115609706473705
+    },
+    {
+      "coefficient": "X2_with_X1",
+      "lower": -0.6348797671107675,
+      "mean": -0.1552312181697991,
+      "median": -0.16496570984680559,
+      "upper": 0.39227714088995913
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The uncertainty interval is a central credible interval."
+    }
+  ],
+  "name": "bfpackContainer_resultsContainer_estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "title": "95% CI Lower Bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "title": "95% CI Upper Bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Estimates Table"
+}

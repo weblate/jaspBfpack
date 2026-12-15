@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "Intercept",
+      "equal": 0.9607868569791712,
+      "larger": 0.03474502872762992,
+      "smaller": 0.004468114293198955
+    },
+    {
+      "coefficient": "education",
+      "equal": 1.0014222118300336e-05,
+      "larger": 0.9999899706489399,
+      "smaller": 1.512894179041153e-08
+    },
+    {
+      "coefficient": "income",
+      "equal": 0.9696449050669147,
+      "larger": 0.025120355455502064,
+      "smaller": 0.005234739477583133
+    },
+    {
+      "coefficient": "gender1",
+      "equal": 0.919557171580765,
+      "larger": 0.0035192626439793373,
+      "smaller": 0.07692356577525565
+    },
+    {
+      "coefficient": "class",
+      "equal": 0.06081695122737004,
+      "larger": 0.9390516476755876,
+      "smaller": 0.00013140109704239808
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Prior probabilities of hypotheses H0, H- and H+: 0.500, 0.250, 0.250"
+    }
+  ],
+  "name": "bfpackContainer_parameterTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "equal",
+        "title": "Pr(H0|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "smaller",
+        "title": "Pr(H-|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "larger",
+        "title": "Pr(H+|Data)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Probabilities of the Standard Hypotheses"
+}

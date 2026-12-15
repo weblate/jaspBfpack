@@ -1,0 +1,100 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 8.34117905446789e-27,
+      "BF=": 8.34117905446789e-27,
+      "BF>": 1,
+      "PHP": 3.420547800814254e-27,
+      "complex=": 0.0012141804367020185,
+      "complex>": 1,
+      "fit=": 1.012769642696358e-29,
+      "fit>": 1,
+      "hypothesis": "H1"
+    },
+    {
+      "BF": 4.875639592750016,
+      "BF=": 1,
+      "BF>": 4.875639592750016,
+      "PHP": 0.9997002928267587,
+      "complex=": 1,
+      "complex>": 0.20486291641139562,
+      "fit=": 1,
+      "fit>": 0.9988377463416375,
+      "hypothesis": "H2"
+    },
+    {
+      "BF": 0.0014617022427341234,
+      "BF=": 1,
+      "BF>": 0.0014617022427341234,
+      "PHP": 0.00029970717324137423,
+      "complex=": 1,
+      "complex>": 0.7951370835886044,
+      "fit=": 1,
+      "fit>": 0.0011622536583625331,
+      "hypothesis": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_specTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "complex=",
+        "title": "Equal-Complex",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "complex>",
+        "title": "Order-Complex",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fit=",
+        "title": "Equal-Fit",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fit>",
+        "title": "Order-Fit",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF=",
+        "title": "Equal-BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF>",
+        "title": "Order-BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "PHP",
+        "title": "Posterior Probability",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "BFs: Manual Hypotheses"
+}

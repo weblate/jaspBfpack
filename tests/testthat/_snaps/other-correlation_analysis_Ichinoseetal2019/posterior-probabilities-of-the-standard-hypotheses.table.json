@@ -1,0 +1,232 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "Del_with_Im_in_g1",
+      "equal": 0.001854712402486707,
+      "larger": 0.9980369809699682,
+      "smaller": 0.00010830662754506853
+    },
+    {
+      "coefficient": "Wmn_with_Im_in_g1",
+      "equal": 0.08796322236765088,
+      "larger": 0.9056423971573972,
+      "smaller": 0.006394380474951956
+    },
+    {
+      "coefficient": "Cat_with_Im_in_g1",
+      "equal": 0.2385163702610227,
+      "larger": 0.7412044132329167,
+      "smaller": 0.02027921650606058
+    },
+    {
+      "coefficient": "Fas_with_Im_in_g1",
+      "equal": 0.5824190470806373,
+      "larger": 0.3359598067914271,
+      "smaller": 0.08162114612793556
+    },
+    {
+      "coefficient": "Rat_with_Im_in_g1",
+      "equal": 0.2887549707014404,
+      "larger": 0.6853782754823456,
+      "smaller": 0.025866753816213905
+    },
+    {
+      "coefficient": "Wmn_with_Del_in_g1",
+      "equal": 0.3659017712918987,
+      "larger": 0.5980143407989699,
+      "smaller": 0.036083887909131404
+    },
+    {
+      "coefficient": "Cat_with_Del_in_g1",
+      "equal": 0.5495205154586892,
+      "larger": 0.38065198208674883,
+      "smaller": 0.06982750245456198
+    },
+    {
+      "coefficient": "Fas_with_Del_in_g1",
+      "equal": 0.5898785158043395,
+      "larger": 0.3233138728471107,
+      "smaller": 0.08680761134854978
+    },
+    {
+      "coefficient": "Rat_with_Del_in_g1",
+      "equal": 0.3973429437260413,
+      "larger": 0.5610953973967954,
+      "smaller": 0.041561658877163316
+    },
+    {
+      "coefficient": "Cat_with_Wmn_in_g1",
+      "equal": 0.015223518239652734,
+      "larger": 0.9837844535642305,
+      "smaller": 0.0009920281961166494
+    },
+    {
+      "coefficient": "Fas_with_Wmn_in_g1",
+      "equal": 0.05251551718633467,
+      "larger": 0.9436065064539189,
+      "smaller": 0.0038779763597466014
+    },
+    {
+      "coefficient": "Rat_with_Wmn_in_g1",
+      "equal": 0.24194689077834775,
+      "larger": 0.7354920041526144,
+      "smaller": 0.02256110506903789
+    },
+    {
+      "coefficient": "Fas_with_Cat_in_g1",
+      "equal": 0.05008910727457826,
+      "larger": 0.946139316233708,
+      "smaller": 0.0037715764917139166
+    },
+    {
+      "coefficient": "Rat_with_Cat_in_g1",
+      "equal": 0.01666994683722347,
+      "larger": 0.9822224027230483,
+      "smaller": 0.0011076504397282876
+    },
+    {
+      "coefficient": "Rat_with_Fas_in_g1",
+      "equal": 0.09867761106538964,
+      "larger": 0.8933310928983065,
+      "smaller": 0.007991296036303958
+    },
+    {
+      "coefficient": "Del_with_Im_in_g2",
+      "equal": 0.45500182495577934,
+      "larger": 0.4883501137772535,
+      "smaller": 0.056648061266967004
+    },
+    {
+      "coefficient": "Wmn_with_Im_in_g2",
+      "equal": 0.649120952670265,
+      "larger": 0.15705497186682962,
+      "smaller": 0.19382407546290537
+    },
+    {
+      "coefficient": "Cat_with_Im_in_g2",
+      "equal": 0.5248183173100596,
+      "larger": 0.07501061634907501,
+      "smaller": 0.40017106634086536
+    },
+    {
+      "coefficient": "Fas_with_Im_in_g2",
+      "equal": 0.6017303097247463,
+      "larger": 0.1031776272423524,
+      "smaller": 0.2950920630329013
+    },
+    {
+      "coefficient": "Rat_with_Im_in_g2",
+      "equal": 0.6498058905394464,
+      "larger": 0.19907847226221165,
+      "smaller": 0.15111563719834198
+    },
+    {
+      "coefficient": "Wmn_with_Del_in_g2",
+      "equal": 0.5858977375473724,
+      "larger": 0.09764354699911106,
+      "smaller": 0.31645871545351656
+    },
+    {
+      "coefficient": "Cat_with_Del_in_g2",
+      "equal": 0.5971520522424791,
+      "larger": 0.29703407545652627,
+      "smaller": 0.10581387230099462
+    },
+    {
+      "coefficient": "Fas_with_Del_in_g2",
+      "equal": 0.5353205229507283,
+      "larger": 0.38646303763733153,
+      "smaller": 0.07821643941194027
+    },
+    {
+      "coefficient": "Rat_with_Del_in_g2",
+      "equal": 0.6294812074325609,
+      "larger": 0.23601124969852755,
+      "smaller": 0.13450754286891162
+    },
+    {
+      "coefficient": "Cat_with_Wmn_in_g2",
+      "equal": 0.6398172647921371,
+      "larger": 0.15304322341635315,
+      "smaller": 0.20713951179150975
+    },
+    {
+      "coefficient": "Fas_with_Wmn_in_g2",
+      "equal": 0.6381029223306373,
+      "larger": 0.19195757172893885,
+      "smaller": 0.1699395059404239
+    },
+    {
+      "coefficient": "Rat_with_Wmn_in_g2",
+      "equal": 0.6382773185223923,
+      "larger": 0.17263688852158596,
+      "smaller": 0.18908579295602163
+    },
+    {
+      "coefficient": "Fas_with_Cat_in_g2",
+      "equal": 0.5887151984264073,
+      "larger": 0.30969388634515094,
+      "smaller": 0.10159091522844188
+    },
+    {
+      "coefficient": "Rat_with_Cat_in_g2",
+      "equal": 0.550198890889781,
+      "larger": 0.09112101897271986,
+      "smaller": 0.35868009013749913
+    },
+    {
+      "coefficient": "Rat_with_Fas_in_g2",
+      "equal": 0.6131704835958469,
+      "larger": 0.12129658164025835,
+      "smaller": 0.2655329347638948
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Group g1 corresponds to level HC in variable Group. Group g2 corresponds to level SZ in variable Group. "
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Prior probabilities of hypotheses H0, H- and H+: 0.500, 0.250, 0.250"
+    }
+  ],
+  "name": "bfpackContainer_parameterTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "equal",
+        "title": "Pr(H0|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "smaller",
+        "title": "Pr(H-|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "larger",
+        "title": "Pr(H+|Data)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Probabilities of the Standard Hypotheses"
+}

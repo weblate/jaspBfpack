@@ -41,20 +41,16 @@ results <- jaspTools::runAnalysis("bfpackTTestMultiSample", "debug.csv", options
 
 
 test_that("Posterior probabilities when testing individual parameters table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_parameterTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(2.58215607191321e-27, 1))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_parameterTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-probabilities-when-testing-individual-parameters")
 })
 
 test_that("Evidence matrix (BFs) table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_matrixTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(1, 9.23271288425205e-20, "H1", 10831052720221249536, 1, "H2"
-                                 ))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_matrixTable"]]
+  jaspTools::expect_snapshot_table(table, "evidence-matrix-b-fs")
 })
 
 test_that("Posterior model probability table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_postTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("H1", 9.23271288425205e-20, "H2", 1))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_postTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-model-probability")
 })
