@@ -40,7 +40,7 @@
 # runAnalysis() binds column types and encodes the options through the analysis form.
 runJaspFileAnalysis <- function(file, index = 1) {
 
-  jaspFile   <- if (file.exists(file)) file else testthat::test_path("jaspfiles", "other", file)
+  jaspFile   <- if (basename(file) != file) file else jaspTools::examplePath(file, source = "other")
   allOptions <- jaspTools::analysisOptions(jaspFile)
   if (!is.null(attr(allOptions, "analysisName")))
     allOptions <- list(allOptions)
