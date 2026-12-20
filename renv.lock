@@ -2305,7 +2305,7 @@
     },
     "jaspBase": {
       "Package": "jaspBase",
-      "Version": "0.20.4",
+      "Version": "0.20.9",
       "Source": "GitHub",
       "Type": "Package",
       "Title": "JASP Base",
@@ -2354,7 +2354,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteSha": "763cb835a7589b72da079b95bbf9491abad4fab3"
+      "RemoteRef": "5892ee6c4add9f3094dc8d2f7f4f4f6d21efabd9",
+      "RemoteSha": "5892ee6c4add9f3094dc8d2f7f4f4f6d21efabd9"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",
@@ -2368,6 +2369,9 @@
       "License": "GPL",
       "Encoding": "UTF-8",
       "LazyData": "true",
+      "Depends": [
+        "R (>= 4.1.0)"
+      ],
       "Imports": [
         "cli",
         "ggplot2 (>= 3.0.0)",
@@ -2386,12 +2390,13 @@
         "vdiffr"
       ],
       "Roxygen": "list(markdown = TRUE)",
-      "Config/roxygen2/version": "8.0.0",
+      "Config/roxygen2/version": "8.1.0",
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspGraphs",
-      "RemoteSha": "23cdda0d795329eb99a2659bf6f325a9194ff292"
+      "RemoteRef": "dbfed0bee84337a700a10f2fb3277db4722715af",
+      "RemoteSha": "dbfed0bee84337a700a10f2fb3277db4722715af"
     },
     "jquerylib": {
       "Package": "jquerylib",
