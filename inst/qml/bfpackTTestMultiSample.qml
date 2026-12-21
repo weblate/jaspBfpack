@@ -86,8 +86,6 @@ Form
 
 	Common.Options{
 		bfTy: true
-		iterationsBf: true
-		iterationsBfDefaultNumber: 10000
-		iterationsBfInfo: qsTr("JASP passes this count to BFpack. BFpack 1.6.3 does not use it for the multivariate t-test.")
+		iterationsBfInfo: qsTr("Accepted for compatibility with saved analyses. The multivariate t-test ignores this setting.")
 	}
 }

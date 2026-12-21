@@ -1,7 +1,7 @@
-test_that("The multivariate t-test forwards the selected BF iteration count", {
-  # BFpack 1.6.3 ignores iter for mvt_test, so check the call at the package boundary.
+test_that("The multivariate t-test ignores the iteration count in saved options", {
+  # Constraints on a single row of means do not use BFpack's matrix Student sampler.
   original <- BFpack::BF
-  received <- NULL
+  received <- "not called"
   testthat::local_mocked_bindings(
     BF = function(x, ...) {
       if (inherits(x, "mvt_test"))
@@ -18,7 +18,7 @@ test_that("The multivariate t-test forwards the selected BF iteration count", {
   options$iterationsBayesFactor <- 4321
   result <- jaspTools::runAnalysis("bfpackTTestMultiSample", data, options)
   expect_equal(result$status, "complete")
-  expect_equal(received, 4321)
+  expect_null(received)
 })
 
 test_that("The multivariate t-test rejects linearly dependent outcomes", {

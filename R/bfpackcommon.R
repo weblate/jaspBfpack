@@ -522,8 +522,10 @@
             "priorProbStandard", "priorProbStandard2", "priorProbStandard3",
             "priorProbComplement", "seed", "setSeed", "bfType", "includeHypothesis", "ciLevel",
             "interactionTerms", "includeInteractionEffect", "priorProbMainZero",
-            "priorProbMainNonZero", "priorProbInteractionZero", "priorProbInteractionNonZero",
-            "iterationsBayesFactor")
+            "priorProbMainNonZero", "priorProbInteractionZero", "priorProbInteractionNonZero")
+  usesBfIterations <- type %in% c("tTestIndependentSamples", "anova")
+  if (usesBfIterations)
+    deps <- c(deps, "iterationsBayesFactor")
 
   resultsContainer <- createJaspContainer()
   resultsContainer$dependOn(optionsFromObject = bfpackContainer[["estimatesState"]], options = deps)
@@ -590,7 +592,7 @@
       }
     }
 
-    if (type %in% c("tTestIndependentSamples", "anova", "tTestMultiSamples"))
+    if (usesBfIterations)
       iterations <- options[["iterationsBayesFactor"]]
     else
       iterations <- NULL

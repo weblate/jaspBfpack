@@ -29,7 +29,7 @@
 ## Fixed
 * The multivariate t-test now rejects linearly dependent outcomes. Versions through 0.97.2.1 could report posterior probability 1 for the alternative with duplicate outcomes.
 * The paired t-test now reports an error when all paired differences are equal. Versions through 0.97.2.1 could show undefined posterior probabilities.
-* The multivariate t-test now passes the requested iteration count to BFpack. BFpack 1.6.3 ignores this argument for this test, so its results are unchanged.
+* The multivariate t-test no longer shows an iteration count for Bayes factors. This setting had no effect on the results.
 * Forms with two standard hypotheses no longer try to display a missing third label.
 * Binary logistic regression now stops when the fit perfectly separates the outcomes or fails to converge. Versions through 0.97.2.1 could report misleading support for a zero slope in these cases.
 * Regression and (M)AN(C)OVA now treat column names such as `Score (alt)` as literal names in model formulas. Earlier versions could interpret these names as function calls.
