@@ -17,3 +17,19 @@ test_that("Log evidence of one is retained when comparing with the best hypothes
   expect_equal(row$bf1, 1)
   expect_equal(row$bf2, 3)
 })
+
+test_that("Log Bayes factors leave manual posterior probabilities on the probability scale", {
+  options <- jaspTools::analysisOptions("bfpackTTestOneSample")
+  options$variables <- "X"
+  options$manualHypotheses <- list(list(value = "#", hypothesisText = "mu > 0",
+                                        priorProbManual = "1", includeHypothesis = TRUE))
+  options$tablesManualHypothesesComputationBfs <- TRUE
+  options$logScale <- TRUE
+  set.seed(1)
+  result <- jaspTools::runAnalysis("bfpackTTestOneSample", data.frame(X = -4:6), options)
+  tables <- result$results$bfpackContainer$collection$bfpackContainer_resultsContainer$collection
+  rows <- tables$bfpackContainer_resultsContainer_specTable$data
+  post <- tables$bfpackContainer_resultsContainer_postTable$data
+  expect_length(rows, 2)
+  expect_equal(vapply(rows, function(row) row$PHP, numeric(1)), vapply(post, function(row) row$prob, numeric(1)))
+})

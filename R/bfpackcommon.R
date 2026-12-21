@@ -955,7 +955,8 @@
     spec <- bfpackContainer[["resultsContainer"]][["resultsState"]]$object$BFtable_confirmatory
     if (!is.null(spec)) {
       if (options[["logScale"]]) {
-        spec <- log(spec)
+        # Keep the posterior probability in column eight on the probability scale.
+        spec[, 1:7] <- log(spec[, 1:7, drop = FALSE])
       }
       dtFill <- data.frame(hypothesis = paste0(gettext("H"), seq(1:nrow(spec))))
       dtFill[, c("complex=", "complex>", "fit=", "fit>", "BF=", "BF>", "BF", "PHP")] <- spec[, 1:8]

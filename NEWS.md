@@ -29,6 +29,7 @@
 ## Fixed
 * The standard Bayes factor table for variances and the multivariate t-test now negates the log Bayes factor for the reverse comparison. Through 0.97.2.5 it showed the reciprocal of the logarithm.
 * The three-hypothesis table now retains log Bayes factors of 1 and explains that 0 marks the best hypothesis.
+* The manual hypotheses table now keeps posterior probabilities between 0 and 1 on the log scale. Through 0.97.2.5 it displayed their logarithms as probabilities.
 * The multivariate t-test now rejects linearly dependent outcomes. Versions through 0.97.2.1 could report posterior probability 1 for the alternative with duplicate outcomes.
 * The paired t-test now reports an error when all paired differences are equal. Versions through 0.97.2.1 could show undefined posterior probabilities.
 * Binary logistic regression now stops when the fit perfectly separates the outcomes or fails to converge. Versions through 0.97.2.1 could report misleading support for a zero slope in these cases.
