@@ -1,0 +1,65 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "f",
+      "lower": 0.601384535211166,
+      "mean": 0.8985249690224787,
+      "median": 0.8737084888309123,
+      "upper": 1.3383230975756168
+    },
+    {
+      "coefficient": "m",
+      "lower": 0.9009143959968141,
+      "mean": 1.3460507085881457,
+      "median": 1.3088739556896005,
+      "upper": 2.00489782245158
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The uncertainty interval is a frequentist confidence interval."
+    }
+  ],
+  "name": "bfpackContainer_resultsContainer_estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "title": "95% CI Lower Bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "title": "95% CI Upper Bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Estimates Table"
+}

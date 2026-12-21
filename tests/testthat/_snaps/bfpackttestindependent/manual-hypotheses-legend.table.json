@@ -1,0 +1,36 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "difference&gt;3",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "difference&lt;0",
+      "number": "H2"
+    },
+    {
+      "hypothesis": "difference&lt;3",
+      "number": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Manual Hypotheses Legend"
+}

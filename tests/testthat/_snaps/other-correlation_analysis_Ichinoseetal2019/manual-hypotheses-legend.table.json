@@ -1,0 +1,36 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "Del_with_Im_in_g1&gt;Del_with_Im_in_g2&amp;Del_with_Wmn_in_g1&gt;Del_with_Wmn_in_g2&amp;Del_with_Cat_in_g1&gt;Del_with_Cat_in_g2&amp;Del_with_Fas_in_g1&gt;Del_with_Fas_in_g2&amp;Del_with_Rat_in_g1&gt;Del_with_Rat_in_g2&amp;Im_with_Wmn_in_g1&gt;Im_with_Wmn_in_g2&amp;Im_with_Cat_in_g1&gt;Im_with_Cat_in_g2&amp;Im_with_Fas_in_g1&gt;Im_with_Fas_in_g2&amp;Im_with_Rat_in_g1&gt;Im_with_Rat_in_g2&amp;Wmn_with_Cat_in_g1&gt;Wmn_with_Cat_in_g2&amp;Wmn_with_Fas_in_g1&gt;Wmn_with_Fas_in_g2&amp;Wmn_with_Rat_in_g1&gt;Wmn_with_Rat_in_g2&amp;Cat_with_Fas_in_g1&gt;Cat_with_Fas_in_g2&amp;Cat_with_Rat_in_g1&gt;Cat_with_Rat_in_g2&amp;Fas_with_Rat_in_g1&gt;Fas_with_Rat_in_g2",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "Del_with_Im_in_g1=Del_with_Im_in_g2&amp;Del_with_Wmn_in_g1=Del_with_Wmn_in_g2&amp;Del_with_Cat_in_g1=Del_with_Cat_in_g2&amp;Del_with_Fas_in_g1=Del_with_Fas_in_g2&amp;Del_with_Rat_in_g1=Del_with_Rat_in_g2&amp;Im_with_Wmn_in_g1=Im_with_Wmn_in_g2&amp;Im_with_Cat_in_g1=Im_with_Cat_in_g2&amp;Im_with_Fas_in_g1=Im_with_Fas_in_g2&amp;Im_with_Rat_in_g1=Im_with_Rat_in_g2&amp;Wmn_with_Cat_in_g1=Wmn_with_Cat_in_g2&amp;Wmn_with_Fas_in_g1=Wmn_with_Fas_in_g2&amp;Wmn_with_Rat_in_g1=Wmn_with_Rat_in_g2&amp;Cat_with_Fas_in_g1=Cat_with_Fas_in_g2&amp;Cat_with_Rat_in_g1=Cat_with_Rat_in_g2&amp;Fas_with_Rat_in_g1=Fas_with_Rat_in_g2",
+      "number": "H2"
+    },
+    {
+      "hypothesis": "complement",
+      "number": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Manual Hypotheses Legend"
+}

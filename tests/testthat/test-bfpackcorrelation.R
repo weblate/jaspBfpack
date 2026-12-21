@@ -48,7 +48,9 @@ options <- list(
   tablesStandardHypothesesViewBfs = TRUE,
   traceplot = FALSE,
   variables = c("adverts", "sales", "airplay", "attract"),
-  variables.types = c("scale", "scale", "scale", "ordinal"),
+  # The archived estimates, Bayes factors and figures used four numeric
+  # columns. The native form now honors the type of the ten-point rating.
+  variables.types = c("scale", "scale", "scale", "scale"),
   variances = "equal"
 )
 
@@ -94,11 +96,8 @@ test_that("Estimates Table results match", {
 })
 
 test_that("Manual Hypotheses Legend table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_legendTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("sales_with_adverts=airplay_with_adverts=attract_with_adverts",
-                                      "H1", "sales_with_adverts&gt;airplay_with_adverts&gt;attract_with_adverts",
-                                      "H2", "complement", "H3"))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_legendTable"]]
+  jaspTools::expect_snapshot_table(table, "manual-hypotheses-legend")
 })
 
 test_that("Evidence Matrix (log BFs) table results match", {
@@ -136,6 +135,25 @@ test_that("Log Standard Hypotheses: View BFs table results match", {
                                       9.71641249738419, 13.5688490952563, 0, "attract_with_sales",
                                       1.49093201057489, 4.72029794667427, 0, "attract_with_airplay"
                                  ))
+})
+
+test_that("Ordinal attraction ratings match a direct mixed correlation fit", {
+  # Keep the original ordered-factor case separate from the scale references.
+  ordinal <- options
+  ordinal$variables.types[4] <- "ordinal"
+  withr::local_preserve_seed()
+  set.seed(1)
+  result <- jaspTools::runAnalysis("bfpackCorrelation", testthat::test_path("sales.csv"), ordinal)
+  tables <- result$results$bfpackContainer$collection$bfpackContainer_resultsContainer$collection
+  rows <- tables$bfpackContainer_resultsContainer_estimatesTable$data
+
+  sales <- read.csv(testthat::test_path("sales.csv"), colClasses = "numeric")
+  sales$attract <- ordered(sales$attract)
+  suppressWarnings(set.seed(1, sample.kind = "Rounding"))
+  reference <- BFpack::cor_test(sales, iter = 2000L, method = "LD", nugget.scale = .995)$correstimates
+  expect_equal(vapply(rows, function(row) row$coefficient, ""), rownames(reference), ignore_attr = TRUE)
+  estimates <- t(vapply(rows, function(row) unlist(row[c("mean", "median", "lower", "upper")]), numeric(4)))
+  expect_equal(unname(estimates), unname(as.matrix(reference)))
 })
 
 # check posterior distribution plots
@@ -282,14 +300,8 @@ test_that("Grouping variable with more than two levels is accepted", {
 })
 
 test_that("Posterior Probabilities of the Standard Hypotheses table with five groups matches", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_parameterTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("contNormal_with_contBinom_in_g1", 0.74047206261738, 0.102327511270414,
-                                      0.157200426112206, "contNormal_with_contBinom_in_g2", 0.72216835145521,
-                                      0.193334274845392, 0.084497373699397, "contNormal_with_contBinom_in_g3",
-                                      0.672879793473952, 0.0667743189101171, 0.260345887615931, "contNormal_with_contBinom_in_g4",
-                                      0.73113876915779, 0.176993991458316, 0.0918672393838935, "contNormal_with_contBinom_in_g5",
-                                      0.632276301291696, 0.0706055141787461, 0.297118184529558))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_parameterTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-probabilities-of-the-standard-hypotheses-table-with-five-groups")
 })
 
 test_that("A nominal variable with more than two levels is still rejected", {

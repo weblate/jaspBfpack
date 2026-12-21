@@ -1,0 +1,33 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "H1",
+      "prob": 0.9999999965705417
+    },
+    {
+      "hypothesis": "H2",
+      "prob": 3.429458325298955e-09
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_postTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prob",
+        "title": "P(H|Data)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Model Probability"
+}

@@ -1,0 +1,89 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 0.37926722065727725,
+      "BF=": 0,
+      "BF>": 0.37926722065727725,
+      "PHP": -3.4294582787994425e-09,
+      "complex=": 0,
+      "complex>": -0.3792672222389895,
+      "fit=": 0,
+      "fit>": -1.58171231792927e-09,
+      "hypothesis": "H1"
+    },
+    {
+      "BF": -19.11159628680629,
+      "BF=": 0,
+      "BF>": -19.11159628680629,
+      "PHP": -19.490863510893025,
+      "complex=": 0,
+      "complex>": -1.1531615451954842,
+      "fit=": 0,
+      "fit>": -20.264757832001774,
+      "hypothesis": "H2"
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_specTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "complex=",
+        "title": "Equal-Complex",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "complex>",
+        "title": "Order-Complex",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fit=",
+        "title": "Equal-Fit",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fit>",
+        "title": "Order-Fit",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF=",
+        "title": "Equal-BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF>",
+        "title": "Order-BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "PHP",
+        "title": "Posterior Probability",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Log BFs: Manual Hypotheses"
+}

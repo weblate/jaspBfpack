@@ -1,0 +1,51 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf0": 9.123758654736747,
+      "bf1": "",
+      "bf2": 168.04939496128745,
+      "coefficient": "pa_with_bmi"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "If a cell is empty the hypothesis in that column is the best performing hypothesis."
+    }
+  ],
+  "name": "bfpackContainer_stdBfTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf0",
+        "title": "Best vs. H0",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf1",
+        "title": "Best vs. H-",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf2",
+        "title": "Best vs. H+",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Standard Hypotheses: View BFs"
+}
