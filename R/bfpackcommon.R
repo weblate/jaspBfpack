@@ -1075,7 +1075,8 @@
 
     if (type == "tTestIndependentSamples") {
       dtFill <- data.frame(coefficient = gettext("difference"))
-      bfs <- as.matrix(bfs)
+      # Welch returns a vector. All three hypotheses belong to the same difference.
+      bfs <- matrix(bfs, nrow = 1L)
     } else {
       dtFill <- data.frame(coefficient = rownames(bfs))
     }
