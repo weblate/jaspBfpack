@@ -608,6 +608,29 @@
                              cov.prob = options[["ciLevel"]],
                              iter = iterations))
 
+    # BFpack 1.6.3 tests the pooled difference against zero regardless of the supplied null.
+    # Center only the standard test. Manual hypotheses and estimates use the original difference.
+    if (!isTryError(results) && type == "tTestIndependentSamples" &&
+        options[["variances"]] == "equal" && options[["muValue"]] != 0) {
+      shiftedEstimates <- estimates
+      shiftedEstimates$estimate[1] <- shiftedEstimates$estimate[1] - shiftedEstimates$null.value
+      shiftedEstimates$null.value[] <- 0
+      .setSeedJASP(options)
+      resultsMu <- try(BFpack::BF(shiftedEstimates,
+                                  complement = options[["complement"]],
+                                  prior.hyp.explo = standPrior,
+                                  log = options[["logScale"]],
+                                  BF.type = bftype,
+                                  cov.prob = options[["ciLevel"]],
+                                  iter = iterations))
+      if (!isTryError(resultsMu)) {
+        results[["BFtu_exploratory"]] <- resultsMu[["BFtu_exploratory"]]
+        results[["PHP_exploratory"]]  <- resultsMu[["PHP_exploratory"]]
+      } else {
+        results <- resultsMu
+      }
+    }
+
     if (isTryError(results)) {
 
       if (grepl("parse_hyp$hyp_mat", results, fixed = TRUE) || grepl("pattern", results, fixed = TRUE)) {
@@ -957,7 +980,8 @@
     spec <- bfpackContainer[["resultsContainer"]][["resultsState"]]$object$BFtable_confirmatory
     if (!is.null(spec)) {
       if (options[["logScale"]]) {
-        spec <- log(spec)
+        # Keep the posterior probability in column eight on the probability scale.
+        spec[, 1:7] <- log(spec[, 1:7, drop = FALSE])
       }
       dtFill <- data.frame(hypothesis = paste0(gettext("H"), seq(1:nrow(spec))))
       dtFill[, c("complex=", "complex>", "fit=", "fit>", "BF=", "BF>", "BF", "PHP")] <- spec[, 1:8]
@@ -1039,11 +1063,13 @@
   if (is.null(bfs)) return()
 
   if (type %in% c("variances", "tTestMultiSamples")) {
-    title1 <- gettext("H0 vs. H±)")
+    title1 <- gettext("H0 vs. H±")
     title2 <- gettext("H± vs. H0")
     stdBfTable$addColumnInfo(name = "bf1", title = title1, type = "number")
     stdBfTable$addColumnInfo(name = "bf2", title = title2, type = "number")
-    stdBfTable$setData(data.frame(bf1 = bfs[1], bf2 = 1/bfs[1]))
+    # BFpack already returns log BFs when logScale is on, so the reciprocal BF is the negative log BF
+    bf2 <- if (options[["logScale"]]) -bfs[1] else 1 / bfs[1]
+    stdBfTable$setData(data.frame(bf1 = bfs[1], bf2 = bf2))
 
   } else {
 
@@ -1054,13 +1080,14 @@
 
     if (type == "tTestIndependentSamples") {
       dtFill <- data.frame(coefficient = gettext("difference"))
-      bfs <- as.matrix(bfs)
+      # Welch returns a vector. All three hypotheses belong to the same difference.
+      bfs <- matrix(bfs, nrow = 1L)
     } else {
       dtFill <- data.frame(coefficient = rownames(bfs))
     }
 
     # For log BFs, evidence ratios become differences on the log scale.
-    comparisonFun <- if (isTRUE(options[["logScale"]])) {
+    comparisonFun <- if (options[["logScale"]]) {
       function(x) max(x) - x
     } else {
       function(x) max(x) / x
@@ -1068,15 +1095,16 @@
 
     # we do the best performing hypothesis vs. the others
     bfs <- t(apply(bfs, 1, comparisonFun))
-    out <- as.data.frame(bfs)
-    outDf <- sapply(out, function(x) {
-    	x[x == 1] <- NA
-    	x
-    })
+    if (options[["logScale"]]) {
+      note <- gettext("A log Bayes factor of zero indicates the best performing hypothesis.")
+    } else {
+      bfs[bfs == 1] <- NA_real_
+      note <- gettext("If a cell is empty the hypothesis in that column is the best performing hypothesis.")
+    }
 
-    dtFill[, c("bf0", "bf1", "bf2")] <- outDf
+    dtFill[, c("bf0", "bf1", "bf2")] <- as.data.frame(bfs)
     stdBfTable$setData(dtFill)
-    stdBfTable$addFootnote(gettext("If a cell is empty the hypothesis in that column is the best performing hypothesis."))
+    stdBfTable$addFootnote(note)
   }
 
 
