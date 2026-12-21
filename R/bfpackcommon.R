@@ -50,20 +50,33 @@
 }
 
 
-.bfpackUnwrapInteractions <- function(options) {
+.bfpackModelFormula <- function(dependent, predictors, options) {
+  # Keep decoded column names literal, even if they look like R expressions.
+  responses <- lapply(dependent, as.name)
+  lhs <- if (length(responses) == 1L) responses[[1L]] else as.call(c(list(quote(cbind)), responses))
+  terms <- lapply(predictors, as.name)
 
-  iaTerms <- options[["interactionTerms"]]
-  iaTrue <- lapply(iaTerms, function(x) {
-    if (x[["includeInteractionEffect"]]) x[["value"]] else NULL
-  })
-
-  iaTrue <- unlist(iaTrue[which(!sapply(iaTrue, is.null))])
-  if (length(iaTrue) > 0) {
-    iaString <- paste0(iaTrue, collapse = "+")
-  } else {
-    iaString <- NULL
+  # Match the two-way labels from Options.qml without splitting names that contain a colon.
+  selected <- Filter(function(term) term[["includeInteractionEffect"]], options[["interactionTerms"]])
+  if (length(selected)) {
+    pairs <- if (length(predictors) >= 2L) utils::combn(predictors, 2L, simplify = FALSE) else list()
+    labels <- vapply(pairs, paste, character(1), collapse = ":")
+    for (term in selected) {
+      index <- which(labels == term[["value"]])
+      if (length(index) != 1L)
+        jaspBase:::.quitAnalysis(gettext(
+          "Cannot identify a unique interaction. Rename columns containing colons and select the interaction again."
+        ))
+      pair <- pairs[[index]]
+      terms[[length(terms) + 1L]] <- call(":", as.name(pair[1L]), as.name(pair[2L]))
+    }
   }
-  return(iaString)
+
+  rhs <- Reduce(function(x, y) call("+", x, y), terms)
+  if (options[["excludeIntercept"]])
+    rhs <- call("-", rhs, 1)
+
+  return(stats::as.formula(call("~", lhs, rhs)))
 }
 
 # function from Joris (BFpack) to get variances interval bounds
@@ -208,7 +221,7 @@
 
   nonfactors <- c(orders, scales)
   if (length(nonfactors) > 0) {
-    if (type == "regression") {
+    if (type %in% c("regression", "tTestMultiSamples")) {
       ttpy <- c("infinity", "variance", "observations", "varCovData")
     } else {
       ttpy <- c("infinity", "variance", "observations")
@@ -216,13 +229,24 @@
     .hasErrors(dataset,
       type = ttpy,
       all.target = nonfactors, observations.amount = "< 3",
-      varCovData.corFun = stats::cov,
+      varCovData.corFun = if (type == "tTestMultiSamples") stats::cor else stats::cov,
       exitAnalysisIfErrors = TRUE
     )
   }
 
- if (type == "tTestPairedSamples" && sum(unlist(options[["pair"]]) != "") > 2) {
-    jaspBase:::.quitAnalysis(gettext("Only two variables can be specified for the paired samples t-test."))
+  if (type == "tTestPairedSamples") {
+    if (length(vars) > 2L)
+      jaspBase:::.quitAnalysis(gettext("Only two variables can be specified for the paired samples t-test."))
+
+    first <- dataset[[vars[1L]]]
+    second <- dataset[[vars[2L]]]
+    differences <- first - second
+    # A constant shift can round differently at each pair's measurement scale.
+    roundoff <- .Machine$double.eps * pmax(abs(first), abs(second))
+    if (max(differences - roundoff) <= min(differences + roundoff))
+      jaspBase:::.quitAnalysis(gettext(
+        "The paired differences have zero variance. Select a pair whose differences vary across observations."
+      ))
   }
 
   return()
@@ -340,25 +364,7 @@
 
     dependent <- decodeColNames(unlist(options[["dependent"]]))
     predictors <- decodeColNames(unlist(options[["predictors"]]))
-    ncov <- length(predictors)
-    covariateString <- paste0(predictors, collapse = "+")
-    # handle the interactions
-    iastring <- .bfpackUnwrapInteractions(options)
-    if (!is.null(iastring)) {
-      covariateString <- paste0(covariateString, "+", iastring)
-    }
-
-    if (length(dependent) > 1) { # means  multivariate linear regression
-      depString <- paste0("cbind(", paste0(dependent, collapse = ","), ")")
-    } else {
-      depString <- dependent
-    }
-
-    if (options[["excludeIntercept"]]) {
-      covariateString <- paste0(covariateString, "-1")
-    }
-
-    formula <- as.formula(paste0(depString, "~", covariateString))
+    formula <- .bfpackModelFormula(dependent, predictors, options)
 
     if (type == "regression") {
       result <- try(lm(formula, data = dataset))
@@ -367,6 +373,18 @@
         result <- try(MASS::polr(formula, data = dataset, Hess = TRUE))
       } else {
         result <- try(glm(formula, data = dataset, family = "binomial"))
+        if (!isTryError(result)) {
+          # A separating direction can exist even when glm reports convergence.
+          margin <- (2 * result[["y"]] - 1) * result[["linear.predictors"]]
+          if (all(margin > 0))
+            jaspBase:::.quitAnalysis(gettext(
+              "Complete separation. The predictors perfectly separate the two outcomes. Simplify the model."
+            ))
+          if (!result[["converged"]])
+            jaspBase:::.quitAnalysis(gettext(
+              "The logistic regression did not converge. Check for separation or simplify the model."
+            ))
+        }
       }
     }
 
@@ -376,30 +394,13 @@
     factorVar <- decodeColNames(options[["fixedFactors"]])
     covariates <- decodeColNames(options[["covariates"]])
 
-    # treat the independent variables
-    istring <- paste0(factorVar, collapse = " + ")
-    if (length(covariates) > 0) { # ANCOVA
-      covString <- paste0(covariates, collapse = " + ")
-      istring <- paste0(istring, " + ", covString)
-    }
-
-    # handle the interactions
-    iastring <- .bfpackUnwrapInteractions(options)
-    if (!is.null(iastring)) {
-      istring <- paste0(istring, "+", iastring)
-    }
-
-    if (options[["excludeIntercept"]]) {
-      istring <- paste0(istring, "-1")
-    }
+    formula <- .bfpackModelFormula(dependent, c(factorVar, covariates), options)
 
     if (length(dependent) == 1) { # ANOVA
 
-      formula <- as.formula(paste0(dependent, "~", istring))
       result <- try(aov(formula, data = dataset))
 
     } else { # manova
-      formula <- as.formula(paste0("cbind(", paste0(dependent, collapse = ","), ") ~ ", istring))
       result <- try(manova(formula, data = dataset))
     }
 

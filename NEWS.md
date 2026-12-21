@@ -27,6 +27,10 @@
 * Interaction terms in the manual hypotheses legend show `:` instead of `___X___`.
 
 ## Fixed
+* The multivariate t-test now rejects linearly dependent outcomes. Versions through 0.97.2.1 could report posterior probability 1 for the alternative with duplicate outcomes.
+* The paired t-test now reports an error when all paired differences are equal. Versions through 0.97.2.1 could show undefined posterior probabilities.
+* Binary logistic regression now stops when the fit perfectly separates the outcomes or fails to converge. Versions through 0.97.2.1 could report misleading support for a zero slope in these cases.
+* Regression and (M)AN(C)OVA now treat column names such as `Score (alt)` as literal names in model formulas. Earlier versions could interpret these names as function calls.
 * Correlation: with more than one covariate, the covariate columns were moved to the end by comparing the column names with the covariates element-wise (`==` recycling) instead of with `%in%`. Depending on the entry order this could permute the covariate columns among themselves. The variables never moved. Covariate order only changes results within Monte Carlo error.
 * The grouping variable (correlation, independent samples t-test, variances) was validated with the type of the first variable. A grouping variable with more than two levels was rejected with "Number of factor levels is ≠ 2" when the first variable was nominal.
 
