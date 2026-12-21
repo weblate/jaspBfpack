@@ -32,6 +32,8 @@
 * The manual hypotheses table now keeps posterior probabilities between 0 and 1 on the log scale. Through 0.97.2.5 it displayed their logarithms as probabilities.
 * The multivariate t-test now rejects linearly dependent outcomes. Versions through 0.97.2.1 could report posterior probability 1 for the alternative with duplicate outcomes.
 * The paired t-test now reports an error when all paired differences are equal. Versions through 0.97.2.1 could show undefined posterior probabilities.
+* The multivariate t-test no longer shows an iteration count for Bayes factors. This setting had no effect on the results.
+* Forms with two standard hypotheses no longer try to display a missing third label.
 * Binary logistic regression now stops when the fit perfectly separates the outcomes or fails to converge. Versions through 0.97.2.1 could report misleading support for a zero slope in these cases.
 * Regression and (M)AN(C)OVA now treat column names such as `Score (alt)` as literal names in model formulas. Earlier versions could interpret these names as function calls.
 * The equal-variance independent samples t-test now uses the specified test value for standard posterior probabilities and Bayes factors. Through 0.97.2.5 it always tested zero. Estimates and manual hypotheses still refer to the original difference.

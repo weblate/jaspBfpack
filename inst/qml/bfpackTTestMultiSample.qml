@@ -86,7 +86,6 @@ Form
 
 	Common.Options{
 		bfTy: true
-		iterationsBf: true
-		iterationsBfDefaultNumber: 10000
+		iterationsBfInfo: qsTr("Accepted for compatibility with saved analyses. The multivariate t-test ignores this setting.")
 	}
 }
