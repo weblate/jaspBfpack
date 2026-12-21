@@ -102,8 +102,8 @@ Group
 			info: qsTr("Prior weight for the second standard hypothesis.")
 	}
 
-	Text { text: standGroup.hypoString[2] ; visible: !onlyUnequal}
-	Text { text: " " + parseFloat(muValue.value); visible: !onlyUnequal & specificMu}
+	Text { text: onlyUnequal ? "" : standGroup.hypoString[2]; visible: !onlyUnequal }
+	Text { text: " " + parseFloat(muValue.value); visible: !onlyUnequal && specificMu }
 
 	FormulaField {
 			fieldWidth: 50

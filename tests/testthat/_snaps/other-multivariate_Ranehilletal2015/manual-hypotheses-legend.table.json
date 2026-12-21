@@ -1,0 +1,36 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "grphigh_on_powerful&gt;grplow_on_powerful&amp;grphigh_on_risk&gt;grplow_on_risk&amp;grphigh_on_testosterone&gt;grplow_on_testosterone&amp;grphigh_on_cortisol&lt;grplow_on_cortisol",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "grphigh_on_powerful=grplow_on_powerful&amp;grphigh_on_risk=grplow_on_risk&amp;grphigh_on_testosterone=grplow_on_testosterone&amp;grphigh_on_cortisol=grplow_on_cortisol",
+      "number": "H2"
+    },
+    {
+      "hypothesis": "complement",
+      "number": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Manual Hypotheses Legend"
+}

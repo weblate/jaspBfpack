@@ -33,24 +33,20 @@ options <-
     tablesStandardHypothesesViewBfs = FALSE
   )
 
-debug <- read.csv("https://raw.githubusercontent.com/jasp-stats/jasp-desktop/development/Resources/Data%20Sets/debug.csv")
+debug <- read.csv(system.file("jaspData", "debug.csv", package = "jaspTools", mustWork = TRUE))
 dt <- debug[, c("contNormal", "facExperim")]
 dt$facExperim <- as.factor(dt$facExperim)
 set.seed(1)
 results <- jaspTools::runAnalysis("bfpackTTestIndependentSamples", dt, options, makeTests = F)
 
 test_that("Manual hypotheses legend table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_legendTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("difference&gt;3", "H1", "difference&lt;0", "H2", "difference&lt;3",
-                                      "H3"))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_legendTable"]]
+  jaspTools::expect_snapshot_table(table, "manual-hypotheses-legend")
 })
 
 test_that("Posterior probabilities when testing individual parameters table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_parameterTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("difference", 0.850906132369181, 0.0562612136566447, 0.0928326539741745
-                                 ))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_parameterTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-probabilities-when-testing-individual-parameters")
 })
 
 test_that("Posterior probabilities plot matches", {
@@ -66,24 +62,16 @@ test_that("Prior probabilities plot matches", {
 })
 
 test_that("Evidence matrix (BFs) table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_matrixTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0, "-<unicode>", "-<unicode>", "H1", "<unicode>", 0, 0.00526177151092475,
-                                      "H2", "<unicode>", -0.00526177151092475, 0, "H3"))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_matrixTable"]]
+  jaspTools::expect_snapshot_table(table, "evidence-matrix-b-fs")
 })
 
 test_that("Posterior model probability table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_postTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("H1", 0, "H2", 0.501315439842767, "H3", 0.498684560157233))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_postTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-model-probability")
 })
 
 test_that("Log BFs: Manual Hypotheses table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_specTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("-<unicode>", 0, "-<unicode>", "-<unicode>", 0, -1.66989053808205,
-                                      0, "-<unicode>", "H1", 0.21384641079905, 0, 0.21384641079905,
-                                      -0.69051975558042, 0, -0.670819403640925, 0, -0.456972992841875,
-                                      "H2", 0.208584639288125, 0, 0.208584639288125, -0.695781527091345,
-                                      0, -0.208584639288125, 0, 0, "H3"))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_specTable"]]
+  jaspTools::expect_snapshot_table(table, "log-b-fs-manual-hypotheses")
 })

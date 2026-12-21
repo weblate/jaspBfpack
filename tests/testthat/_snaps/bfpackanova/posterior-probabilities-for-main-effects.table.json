@@ -1,0 +1,44 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "facGender",
+      "fullModel": 0.057760963576460905,
+      "noEffect": 0.942239036423539
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Prior probabilities of the main effects: 0.500, 0.500."
+    }
+  ],
+  "name": "bfpackContainer_mainEffectsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "noEffect",
+        "title": "Pr(No effect)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fullModel",
+        "title": "Pr(Full Model)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Probabilities for Main Effects"
+}

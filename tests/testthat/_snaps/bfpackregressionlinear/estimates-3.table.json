@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "Intercept",
+      "lower": -0.08136904479913923,
+      "mean": -8.2413048295529e-17,
+      "median": -8.2413048295529e-17,
+      "upper": 0.08136904479913906
+    },
+    {
+      "coefficient": "adverts",
+      "lower": 0.4286799632099297,
+      "mean": 0.510846225434073,
+      "median": 0.510846225434073,
+      "upper": 0.5930124876582163
+    },
+    {
+      "coefficient": "airplay",
+      "lower": 0.428699344536524,
+      "mean": 0.5119881435975873,
+      "median": 0.5119881435975873,
+      "upper": 0.5952769426586505
+    },
+    {
+      "coefficient": "attract",
+      "lower": 0.10855655882786207,
+      "mean": 0.19168342730502946,
+      "median": 0.19168342730502946,
+      "upper": 0.27481029578219685
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The uncertainty interval is a frequentist confidence interval as well as a credible interval with a noninformative Jeffrey's prior."
+    }
+  ],
+  "name": "bfpackContainer_resultsContainer_estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "title": "95% CI Lower Bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "title": "95% CI Upper Bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Estimates Table"
+}

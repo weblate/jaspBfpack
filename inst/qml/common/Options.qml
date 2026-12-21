@@ -26,6 +26,7 @@ Section
 	property bool bfTy: true
 	property bool iterationsBf: false
 	property var iterationsBfDefaultNumber: 10000
+	property string iterationsBfInfo: qsTr("Number of iterations used when Bayes factors are computed by sampling.")
 	property bool interactions: false
 	property bool anova: false
 	property bool variances: false
@@ -156,7 +157,7 @@ Section
 			defaultValue: iterationsBfDefaultNumber
 			min: 2000
 			fieldWidth: 60 * preferencesModel.uiScale
-			info: qsTr("Number of iterations used when Bayes factors are computed by sampling.")
+			info: iterationsBfInfo
 		}
 
 		IntegerField

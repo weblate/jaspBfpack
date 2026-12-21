@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "Strength_with_LBA_in_g1",
+      "equal": 0.05445194611447429,
+      "larger": 0.9424138766294019,
+      "smaller": 0.003134177256123764
+    },
+    {
+      "coefficient": "Strength_with_LBA_in_g2",
+      "equal": 0.7974168363049253,
+      "larger": 0.06746599461573533,
+      "smaller": 0.13511716907933924
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Group g1 corresponds to level ori in variable group. Group g2 corresponds to level rep in variable group. "
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Prior probabilities of hypotheses H0, H- and H+: 0.500, 0.250, 0.250"
+    }
+  ],
+  "name": "bfpackContainer_parameterTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "equal",
+        "title": "Pr(H0|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "smaller",
+        "title": "Pr(H-|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "larger",
+        "title": "Pr(H+|Data)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Probabilities of the Standard Hypotheses"
+}

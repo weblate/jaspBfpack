@@ -1,0 +1,40 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "class&gt;education&gt;income&gt;0",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "education&gt;(class,income)&gt;0",
+      "number": "H2"
+    },
+    {
+      "hypothesis": "class=education=income&gt;0",
+      "number": "H3"
+    },
+    {
+      "hypothesis": "complement",
+      "number": "H4"
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Manual Hypotheses Legend"
+}

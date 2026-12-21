@@ -1,0 +1,32 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "pa_ord_with_bmi_ord=0",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "complement",
+      "number": "H2"
+    }
+  ],
+  "footnotes": [],
+  "name": "bfpackContainer_resultsContainer_legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Manual Hypotheses Legend"
+}

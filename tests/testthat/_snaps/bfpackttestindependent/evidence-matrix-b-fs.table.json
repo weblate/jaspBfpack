@@ -1,0 +1,63 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "H1": 0,
+      "H2": "-∞",
+      "H3": "-∞",
+      "hypothesis": "H1"
+    },
+    {
+      "H1": "∞",
+      "H2": 0,
+      "H3": 0.005261771510924745,
+      "hypothesis": "H2"
+    },
+    {
+      "H1": "∞",
+      "H2": -0.005261771510924745,
+      "H3": 0,
+      "hypothesis": "H3"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The BFs are to be interpreted as the hypotheses in rows over the hypotheses in columns."
+    }
+  ],
+  "name": "bfpackContainer_resultsContainer_matrixTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H1",
+        "title": "H1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H2",
+        "title": "H2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H3",
+        "title": "H3",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Evidence Matrix (log BFs)"
+}
