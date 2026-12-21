@@ -37,7 +37,7 @@
 #' @param excludeIntercept, Remove the intercept from the fitted model. This is often appropriate for ANOVA-style parameterizations.
 #'    Defaults to \code{FALSE}.
 #' @param interactionTerms, Available two-way interaction terms generated from the selected predictors, factors, or covariates.
-#' @param iterationsBayesFactor, Number of iterations used when Bayes factors are computed by sampling.
+#' @param iterationsBayesFactor, Accepted for compatibility with saved analyses. The multivariate t-test ignores this setting.
 #' @param iterationsEstimation, Number of posterior draws used to estimate the correlation model.
 #' @param logScale, Report Bayes factors on the natural logarithm scale.
 #'    Defaults to \code{FALSE}.
@@ -77,6 +77,7 @@
 #' }
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 bfpackTTestMultiSample <- function(
           data = NULL,
           version = "1",

@@ -74,7 +74,7 @@ Defaults to \code{FALSE}.}
 
 \item{interactionTerms, }{Available two-way interaction terms generated from the selected predictors, factors, or covariates.}
 
-\item{iterationsBayesFactor, }{Number of iterations used when Bayes factors are computed by sampling.}
+\item{iterationsBayesFactor, }{Accepted for compatibility with saved analyses. The multivariate t-test ignores this setting.}
 
 \item{iterationsEstimation, }{Number of posterior draws used to estimate the correlation model.}
 
