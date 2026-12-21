@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "H1": 1,
+      "H2": 0.311864172102572,
+      "H3": 1.059339194575667,
+      "H4": 49.525870991625034,
+      "hypothesis": "H1"
+    },
+    {
+      "H1": 3.206524152030841,
+      "H2": 1,
+      "H3": 3.396796712599775,
+      "H4": 158.80590148500931,
+      "hypothesis": "H2"
+    },
+    {
+      "H1": 0.9439847077503479,
+      "H2": 0.29439500936005064,
+      "H3": 1,
+      "H4": 46.751664854110594,
+      "hypothesis": "H3"
+    },
+    {
+      "H1": 0.020191467206484928,
+      "H2": 0.006296995203886654,
+      "H3": 0.021389612607818735,
+      "H4": 1,
+      "hypothesis": "H4"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The BFs are to be interpreted as the hypotheses in rows over the hypotheses in columns."
+    }
+  ],
+  "name": "bfpackContainer_resultsContainer_matrixTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H1",
+        "title": "H1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H2",
+        "title": "H2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H3",
+        "title": "H3",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H4",
+        "title": "H4",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Evidence Matrix (BFs)"
+}

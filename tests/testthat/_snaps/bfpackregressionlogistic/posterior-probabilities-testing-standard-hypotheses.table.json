@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "contNormal",
+      "equal": 0.7797317952760401,
+      "larger": 0.17556065529955953,
+      "smaller": 0.044707549424400396
+    },
+    {
+      "coefficient": "contcor1",
+      "equal": 0.7243377219265461,
+      "larger": 0.24028729147618152,
+      "smaller": 0.035374986597272326
+    },
+    {
+      "coefficient": "1|2",
+      "equal": 6.916280816108032e-07,
+      "larger": 9.53357227078577e-09,
+      "smaller": 0.9999992988383462
+    },
+    {
+      "coefficient": "2|3",
+      "equal": 0.35107741799132414,
+      "larger": 0.011340766223262418,
+      "smaller": 0.6375818157854134
+    },
+    {
+      "coefficient": "3|4",
+      "equal": 0.45766297055808025,
+      "larger": 0.5262715548338411,
+      "smaller": 0.016065474608078667
+    },
+    {
+      "coefficient": "4|5",
+      "equal": 1.4791042657813318e-06,
+      "larger": 0.9999985000273099,
+      "smaller": 2.0868424218726666e-08
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Prior probabilities of hypotheses H0, H- and H+: 0.333, 0.333, 0.333"
+    }
+  ],
+  "name": "bfpackContainer_parameterTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "equal",
+        "title": "Pr(H0|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "smaller",
+        "title": "Pr(H-|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "larger",
+        "title": "Pr(H+|Data)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Probabilities of the Standard Hypotheses"
+}

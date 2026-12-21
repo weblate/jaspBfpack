@@ -1,0 +1,44 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "contBinom:contcor1",
+      "fullModel": 0.9423752205912953,
+      "noEffect": 0.05762477940870459
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Prior probabilities of the interaction effects: 0.010, 0.990."
+    }
+  ],
+  "name": "bfpackContainer_iaEffectsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "noEffect",
+        "title": "Pr(No effect)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fullModel",
+        "title": "Pr(Full model)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Probabilities for Interaction Effects"
+}

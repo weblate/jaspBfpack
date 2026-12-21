@@ -1,0 +1,69 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "facGenderf",
+      "equal": 0.8369541622301382,
+      "larger": 0.018199683108361897,
+      "smaller": 0.1448461546614999
+    },
+    {
+      "coefficient": "facGenderm",
+      "equal": 0.7934281041636077,
+      "larger": 0.048811192368667225,
+      "smaller": 0.15776070346772514
+    },
+    {
+      "coefficient": "facFive",
+      "equal": 0.9171950722067023,
+      "larger": 0.04426064367585334,
+      "smaller": 0.03854428411744432
+    },
+    {
+      "coefficient": "facGenderm:facFive",
+      "equal": 0.8824309326702742,
+      "larger": 0.0845753731158548,
+      "smaller": 0.03299369421387111
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Prior probabilities of hypotheses H0, H- and H+: 0.333, 0.333, 0.333"
+    }
+  ],
+  "name": "bfpackContainer_parameterTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "equal",
+        "title": "Pr(H0|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "smaller",
+        "title": "Pr(H-|Data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "larger",
+        "title": "Pr(H+|Data)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Probabilities of the Standard Hypotheses"
+}
