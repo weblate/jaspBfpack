@@ -9,3 +9,20 @@ test_that("The multivariate t-test rejects linearly dependent outcomes", {
     expect_match(result$results$errorMessage, "positive-definite")
   }
 })
+
+test_that("Multivariate t-test reverses evidence on both the raw and log scales", {
+  set.seed(1)
+  data <- data.frame(X = rnorm(40), Y = rnorm(40))
+  options <- jaspTools::analysisOptions("bfpackTTestMultiSample")
+  options$variables <- c("X", "Y")
+  options$testValues <- lapply(options$variables, function(v) list(value = v, testValue = 0))
+  options$tablesStandardHypothesesViewBfs <- TRUE
+
+  for (logScale in c(FALSE, TRUE)) {
+    options$logScale <- logScale
+    set.seed(1)
+    result <- jaspTools::runAnalysis("bfpackTTestMultiSample", data, options)
+    row <- result$results$bfpackContainer$collection$bfpackContainer_stdBfTable$data[[1]]
+    expect_equal(row$bf2, if (logScale) -row$bf1 else 1 / row$bf1)
+  }
+})
