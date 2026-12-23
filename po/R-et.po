@@ -1,72 +1,82 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-09-09 14:25\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
+"r/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-22 21:57+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "BFpack does not accept factor levels that contain spaces. Please remove the "
 "spaces from your factor levels to continue."
 msgstr ""
+"BFpack ei aktsepteeri tühikuid sisaldavaid faktoritasemeid. Jätkamiseks "
+"eemaldage faktoritasemetest tühikud."
 
 msgid "Only two variables can be specified for the paired samples t-test."
-msgstr ""
+msgstr "Paarisvalimite t-testi jaoks saab määrata ainult kaks tunnust."
 
 msgid "The parameter estimation failed. Error message: %1$s"
-msgstr ""
+msgstr "Parameetrite hindamine ebaõnnestus. Veateade: %1$s"
 
 msgid "Could not extract parameter names. Error message: %1$s"
-msgstr ""
+msgstr "Parameetrite nimesid ei õnnestunud eraldada. Veateade: %1$s"
 
 msgid ""
 "BFpack does not accept factor levels that start with a number. Please remove "
 "the numbers from your factor levels to continue."
 msgstr ""
+"BFpack ei aktsepteeri arvuga algavaid faktoritasemeid. Jätkamiseks eemaldage "
+"faktoritasemetest arvud."
 
 msgid ""
 "BFpack failed because of an issue with the specification of the manual "
 "hypotheses. Please check that you specified them correctly. You should then "
 "refresh the analysis."
 msgstr ""
+"BFpacki töö ebaõnnestus käsitsi määratud hüpoteeside spetsifikatsiooni "
+"probleemi tõttu. Kontrollige, kas olete hüpoteesid õigesti määranud. "
+"Seejärel värskendage analüüsi."
 
 msgid "BFpack failed with the following error message: %1$s"
-msgstr ""
+msgstr "BFpacki töö ebaõnnestus järgmise veateatega: %1$s"
 
 msgid "Posterior Probabilities of the Standard Hypotheses"
-msgstr ""
+msgstr "Standardhüpoteeside järeltõenäosused"
 
 msgid "Equal Variances"
-msgstr ""
+msgstr "Võrdsed dispersioonid"
 
 msgid "Unequal Variances"
-msgstr ""
+msgstr "Erinevad dispersioonid"
 
 msgid "Pr(H0|Data)"
-msgstr ""
+msgstr "Pr(H0|andmed)"
 
 msgid "Pr(H±|Data)"
-msgstr ""
+msgstr "Pr(H±|andmed)"
 
 msgid "Pr(H-|Data)"
-msgstr ""
+msgstr "Pr(H-|andmed)"
 
 msgid "Pr(H+|Data)"
-msgstr ""
+msgstr "Pr(H+|andmed)"
 
 msgid "%1$sGroup %2$s corresponds to level %3$s in variable %4$s."
-msgstr ""
+msgstr "%1$sRühm %2$s vastab tunnuse %4$s tasemele %3$s."
 
 msgid "Prior probabilities of hypotheses H0 and H±:"
-msgstr ""
+msgstr "Hüpoteeside H0 ja H± eeltõenäosused:"
 
 msgid "Prior probabilities of hypotheses H0, H- and H+:"
-msgstr ""
+msgstr "Hüpoteeside H0, H- ja H+ eeltõenäosused:"
 
 msgid ""
 "R-hat values for the posterior samples of the correlation coefficients are "
@@ -79,6 +89,15 @@ msgid ""
 "                                           The following variables have R-"
 "hat > 1.05: %1$s."
 msgstr ""
+"Korrelatsioonikordajate järeljaotuse väljavõtete R-hat väärtused on suuremad "
+"kui 1,05.\n"
+"                                           See viitab sellele, et ahelad ei "
+"ole hästi koondunud.\n"
+"                                           Kui kasutasite väljavõtmise "
+"meetodit 'LD', proovige vähendada nugget-parameetrit või suurendada ahelate "
+"iteratsioonide arvu.\n"
+"                                           Järgmiste tunnuste R-hat > 1,05: "
+"%1$s."
 
 msgid ""
 "The multivariate R-hat value is larger than 1.05, indicating that the chains "
@@ -86,182 +105,195 @@ msgid ""
 "                              If you used the 'LD' sampling method try "
 "decreasing the nugget parameter or running the chains for more iterations."
 msgstr ""
+"Mitmemõõtmeline R-hat väärtus on suurem kui 1,05, mis viitab sellele, et "
+"ahelad ei ole hästi koondunud.\n"
+"                              Kui kasutasite väljavõtmise meetodit 'LD', "
+"proovige vähendada nugget-parameetrit või suurendada ahelate iteratsioonide "
+"arvu."
 
 msgid ""
 "The number of factor levels in the grouping is greater than 2.\n"
 "                                         Only the first two levels were used."
 msgstr ""
+"Rühmitaval faktoril on rohkem kui 2 taset.\n"
+"                                         Kasutati ainult kaht esimest taset."
 
 msgid "Posterior Probabilities for Main Effects"
-msgstr ""
+msgstr "Peamõjude järeltõenäosused"
 
 msgid "Pr(No effect)"
-msgstr ""
+msgstr "Pr(efekt puudub)"
 
 msgid "Pr(Full Model)"
-msgstr ""
+msgstr "Pr(täismudel)"
 
 msgid "Prior probabilities of the main effects: %1$s."
-msgstr ""
+msgstr "Peamõjude eeltõenäosused: %1$s."
 
 msgid "Posterior Probabilities for Interaction Effects"
-msgstr ""
+msgstr "Interaktsiooniefektide järeltõenäosused"
 
 msgid "Pr(Full model)"
-msgstr ""
+msgstr "Pr(täismudel)"
 
 msgid "Prior probabilities of the interaction effects: %1$s."
-msgstr ""
+msgstr "Interaktsiooniefektide eeltõenäosused: %1$s."
 
 msgid "Manual Hypotheses Legend"
-msgstr ""
+msgstr "Käsitsi määratud hüpoteeside legend"
 
 msgid "Hypothesis"
-msgstr ""
+msgstr "Hüpotees"
 
 msgid "Check the 'Include' box to test the hypothesis."
-msgstr ""
+msgstr "Hüpoteesi testimiseks märkige ruut 'Kaasa'."
 
 msgid "H%i"
-msgstr ""
+msgstr "H%i"
 
 msgid "Evidence Matrix (log BFs)"
-msgstr ""
+msgstr "Tõendusmaatriks (log BF-id)"
 
 msgid "Evidence Matrix (BFs)"
-msgstr ""
+msgstr "Tõendusmaatriks (BF-id)"
 
 msgid "H1"
-msgstr ""
+msgstr "H1"
 
 msgid ""
 "The BFs are to be interpreted as the hypotheses in rows over the hypotheses "
 "in columns."
 msgstr ""
+"BF-id näitavad ridades olevate hüpoteeside tõendust veergudes olevate "
+"hüpoteeside suhtes."
 
 msgid "Posterior Model Probability"
-msgstr ""
+msgstr "Mudeli järeltõenäosus"
 
 msgid "P(H|Data)"
-msgstr ""
+msgstr "P(H|andmed)"
 
 msgid "Log BFs: Manual Hypotheses"
-msgstr ""
+msgstr "Log BF-id: käsitsi määratud hüpoteesid"
 
 msgid "BFs: Manual Hypotheses"
-msgstr ""
+msgstr "BF-id: käsitsi määratud hüpoteesid"
 
 msgid "Equal-Complex"
-msgstr ""
+msgstr "Võrdsuse keerukus"
 
 msgid "Order-Complex"
-msgstr ""
+msgstr "Järjestuse keerukus"
 
 msgid "Equal-Fit"
-msgstr ""
+msgstr "Võrdsuse sobivus"
 
 msgid "Order-Fit"
-msgstr ""
+msgstr "Järjestuse sobivus"
 
 msgid "Equal-BF"
-msgstr ""
+msgstr "Võrdsuse BF"
 
 msgid "Order-BF"
-msgstr ""
+msgstr "Järjestuse BF"
 
 msgid "BF"
-msgstr ""
+msgstr "BF"
 
 msgid "Posterior Probability"
-msgstr ""
+msgstr "Järeltõenäosus"
 
 msgid "H"
-msgstr ""
+msgstr "H"
 
 msgid "Estimates Table"
-msgstr ""
+msgstr "Hinnangute tabel"
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s%% CI"
 
 msgid "%s Lower Bound"
-msgstr ""
+msgstr "%s alumine piir"
 
 msgid "%s Upper Bound"
-msgstr ""
+msgstr "%s ülemine piir"
 
 msgid "Mean"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "Median"
-msgstr ""
+msgstr "Mediaan"
 
 msgid "The uncertainty interval is a central credible interval."
-msgstr ""
+msgstr "Määramatuse vahemik on tsentraalne usutavusvahemik."
 
 msgid "The uncertainty interval is a frequentist confidence interval."
-msgstr ""
+msgstr "Määramatuse vahemik on klassikaline usaldusvahemik."
 
 msgid ""
 "The uncertainty interval is a frequentist confidence interval as well as a "
 "credible interval with a noninformative Jeffrey's prior."
 msgstr ""
+"Määramatuse vahemik on nii klassikaline usaldusvahemik kui ka "
+"mitteinformatiivse Jeffreysi eeljaotusega usutavusvahemik."
 
 msgid "Log Standard Hypotheses: View BFs"
-msgstr ""
+msgstr "Standardhüpoteesid: vaata log BF-e"
 
 msgid "Standard Hypotheses: View BFs"
-msgstr ""
+msgstr "Standardhüpoteesid: vaata BF-e"
 
 msgid "H0 vs. H±)"
-msgstr ""
+msgstr "H0 vs H±"
 
 msgid "H± vs. H0"
-msgstr ""
+msgstr "H± vs H0"
 
 msgid "Best vs. H0"
-msgstr ""
+msgstr "Parim vs H0"
 
 msgid "Best vs. H-"
-msgstr ""
+msgstr "Parim vs H-"
 
 msgid "Best vs. H+"
-msgstr ""
+msgstr "Parim vs H+"
 
 msgid "difference"
-msgstr ""
+msgstr "erinevus"
 
 msgid ""
 "If a cell is empty the hypothesis in that column is the best performing "
 "hypothesis."
 msgstr ""
+"Kui lahter on tühi, on selle veeru hüpotees kõige paremate tulemustega "
+"hüpotees."
 
 msgid "Prior and Posterior Probabilities"
-msgstr ""
+msgstr "Eel- ja järeltõenäosused"
 
 msgid "Prior Probabilities"
-msgstr ""
+msgstr "Eeltõenäosused"
 
 msgid "Posterior Probabilities"
-msgstr ""
+msgstr "Järeltõenäosused"
 
 msgid "Posterior Distribution"
-msgstr ""
+msgstr "Järeljaotus"
 
 msgid "Prior"
-msgstr ""
+msgstr "Eeljaotus"
 
 msgid "Posterior"
-msgstr ""
+msgstr "Järeljaotus"
 
 msgid "ρ"
-msgstr ""
+msgstr "ρ"
 
 msgid "Traceplot"
-msgstr ""
+msgstr "Jäljegraafik"
 
 msgid "x"
-msgstr ""
+msgstr "x"
 
 msgid "Iterations"
-msgstr ""
+msgstr "Iteratsioonid"
