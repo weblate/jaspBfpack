@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspBfpack 0.1\n"
 "Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
-"POT-Creation-Date: 2026-09-09 14:25\n"
+"POT-Creation-Date: 2026-12-23 10:41\n"
 "PO-Revision-Date: 2026-01-01 00:00+0000\n"
 "Last-Translator: JASP translators\n"
 "Language-Team: Chinese (Traditional)\n"
@@ -12,6 +12,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid ""
+"Cannot identify a unique interaction. Rename columns containing colons and "
+"select the interaction again."
+msgstr ""
+
 #, fuzzy
 msgid ""
 "BFpack does not accept factor levels that contain spaces. Please remove the "
@@ -20,6 +25,21 @@ msgstr "BFpack不接受包含空格的因子水平。請移除因子水平中的
 
 msgid "Only two variables can be specified for the paired samples t-test."
 msgstr "配對樣本t檢驗只能指定兩個變數。"
+
+msgid ""
+"The paired differences have zero variance. Select a pair whose differences "
+"vary across observations."
+msgstr ""
+
+msgid ""
+"Complete separation. The predictors perfectly separate the two outcomes. "
+"Simplify the model."
+msgstr ""
+
+msgid ""
+"The logistic regression did not converge. Check for separation or simplify "
+"the model."
+msgstr ""
 
 msgid "The parameter estimation failed. Error message: %1$s"
 msgstr "引數估計失敗。錯誤訊息：%1$s"
@@ -232,7 +252,8 @@ msgstr "對數標準假設：檢視BFs"
 msgid "Standard Hypotheses: View BFs"
 msgstr "標準假設：檢視BFs"
 
-msgid "H0 vs. H±)"
+#, fuzzy
+msgid "H0 vs. H±"
 msgstr "H0對H±)"
 
 msgid "H± vs. H0"
@@ -249,6 +270,10 @@ msgstr "最佳對H+"
 
 msgid "difference"
 msgstr "差異"
+
+#, fuzzy
+msgid "A log Bayes factor of zero indicates the best performing hypothesis."
+msgstr "如果某個單元格為空，則該列中的假設為表現最佳的假設。"
 
 #, fuzzy
 msgid ""

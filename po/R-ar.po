@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"POT-Creation-Date: 2026-09-09 14:25\n"
+"POT-Creation-Date: 2026-12-23 10:41\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: ar\n"
@@ -12,11 +12,31 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 
 msgid ""
+"Cannot identify a unique interaction. Rename columns containing colons and "
+"select the interaction again."
+msgstr ""
+
+msgid ""
 "BFpack does not accept factor levels that contain spaces. Please remove the "
 "spaces from your factor levels to continue."
 msgstr ""
 
 msgid "Only two variables can be specified for the paired samples t-test."
+msgstr ""
+
+msgid ""
+"The paired differences have zero variance. Select a pair whose differences "
+"vary across observations."
+msgstr ""
+
+msgid ""
+"Complete separation. The predictors perfectly separate the two outcomes. "
+"Simplify the model."
+msgstr ""
+
+msgid ""
+"The logistic regression did not converge. Check for separation or simplify "
+"the model."
 msgstr ""
 
 msgid "The parameter estimation failed. Error message: %1$s"
@@ -214,7 +234,7 @@ msgstr ""
 msgid "Standard Hypotheses: View BFs"
 msgstr ""
 
-msgid "H0 vs. H±)"
+msgid "H0 vs. H±"
 msgstr ""
 
 msgid "H± vs. H0"
@@ -230,6 +250,9 @@ msgid "Best vs. H+"
 msgstr ""
 
 msgid "difference"
+msgstr ""
+
+msgid "A log Bayes factor of zero indicates the best performing hypothesis."
 msgstr ""
 
 msgid ""

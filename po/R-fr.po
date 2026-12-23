@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: R-jaspBfpack\n"
-"POT-Creation-Date: 2026-09-09 14:25\n"
+"POT-Creation-Date: 2026-12-23 10:41\n"
 "PO-Revision-Date: 2026-08-10 00:00+0000\n"
 "Last-Translator: automated <noreply>\n"
 "Language-Team: French\n"
@@ -11,18 +11,39 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 
+msgid ""
+"Cannot identify a unique interaction. Rename columns containing colons and "
+"select the interaction again."
+msgstr ""
+
 #, fuzzy
 msgid ""
 "BFpack does not accept factor levels that contain spaces. Please remove the "
 "spaces from your factor levels to continue."
 msgstr ""
-"BFpack n'accepte pas les niveaux de facteur qui contiennent des espaces."
-"Veuillez retirer les espaces de vos niveaux de facteur pour continuer."
+"BFpack n'accepte pas les niveaux de facteur qui contiennent des "
+"espaces.Veuillez retirer les espaces de vos niveaux de facteur pour "
+"continuer."
 
 msgid "Only two variables can be specified for the paired samples t-test."
 msgstr ""
 "Seules deux variables peuvent être spécifiées pour le test t pour "
 "échantillons appariés."
+
+msgid ""
+"The paired differences have zero variance. Select a pair whose differences "
+"vary across observations."
+msgstr ""
+
+msgid ""
+"Complete separation. The predictors perfectly separate the two outcomes. "
+"Simplify the model."
+msgstr ""
+
+msgid ""
+"The logistic regression did not converge. Check for separation or simplify "
+"the model."
+msgstr ""
 
 msgid "The parameter estimation failed. Error message: %1$s"
 msgstr "L'estimation des paramètres a échoué. Message d'erreur : %1$s"
@@ -35,8 +56,8 @@ msgid ""
 "BFpack does not accept factor levels that start with a number. Please remove "
 "the numbers from your factor levels to continue."
 msgstr ""
-"BFpack n'accepte pas les niveaux de facteur qui commencent par un nombre."
-"Veuillez retirer les nombres de vos niveaux de facteur pour continuer."
+"BFpack n'accepte pas les niveaux de facteur qui commencent par un "
+"nombre.Veuillez retirer les nombres de vos niveaux de facteur pour continuer."
 
 #, fuzzy
 msgid ""
@@ -250,7 +271,8 @@ msgstr "Hypothèses standard logarithmiques : Afficher les FB"
 msgid "Standard Hypotheses: View BFs"
 msgstr "Hypothèses standard : Afficher les FB"
 
-msgid "H0 vs. H±)"
+#, fuzzy
+msgid "H0 vs. H±"
 msgstr "H0 vs. H±)"
 
 msgid "H± vs. H0"
@@ -267,6 +289,12 @@ msgstr "Meilleur vs. H+"
 
 msgid "difference"
 msgstr "différence"
+
+#, fuzzy
+msgid "A log Bayes factor of zero indicates the best performing hypothesis."
+msgstr ""
+"Si une cellule est vide, l'hypothèse de cette colonne est l'hypothèse "
+"offrantles meilleures performances."
 
 #, fuzzy
 msgid ""

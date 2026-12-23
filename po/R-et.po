@@ -1,6 +1,7 @@
 msgid ""
 msgstr ""
-"POT-Creation-Date: 2026-09-09 14:25\n"
+"POT-Creation-Date: 2026-12-23 10:41\n"
+"PO-Revision-Date: 2026-12-22 21:57+0000\n"
 "Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
 "r/et/>\n"
@@ -10,8 +11,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-22 21:57+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid ""
+"Cannot identify a unique interaction. Rename columns containing colons and "
+"select the interaction again."
+msgstr ""
 
 msgid ""
 "BFpack does not accept factor levels that contain spaces. Please remove the "
@@ -22,6 +27,21 @@ msgstr ""
 
 msgid "Only two variables can be specified for the paired samples t-test."
 msgstr "Paarisvalimite t-testi jaoks saab määrata ainult kaks tunnust."
+
+msgid ""
+"The paired differences have zero variance. Select a pair whose differences "
+"vary across observations."
+msgstr ""
+
+msgid ""
+"Complete separation. The predictors perfectly separate the two outcomes. "
+"Simplify the model."
+msgstr ""
+
+msgid ""
+"The logistic regression did not converge. Check for separation or simplify "
+"the model."
+msgstr ""
 
 msgid "The parameter estimation failed. Error message: %1$s"
 msgstr "Parameetrite hindamine ebaõnnestus. Veateade: %1$s"
@@ -243,7 +263,8 @@ msgstr "Standardhüpoteesid: vaata log BF-e"
 msgid "Standard Hypotheses: View BFs"
 msgstr "Standardhüpoteesid: vaata BF-e"
 
-msgid "H0 vs. H±)"
+#, fuzzy
+msgid "H0 vs. H±"
 msgstr "H0 vs H±"
 
 msgid "H± vs. H0"
@@ -260,6 +281,12 @@ msgstr "Parim vs H+"
 
 msgid "difference"
 msgstr "erinevus"
+
+#, fuzzy
+msgid "A log Bayes factor of zero indicates the best performing hypothesis."
+msgstr ""
+"Kui lahter on tühi, on selle veeru hüpotees kõige paremate tulemustega "
+"hüpotees."
 
 msgid ""
 "If a cell is empty the hypothesis in that column is the best performing "

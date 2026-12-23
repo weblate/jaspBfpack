@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspBfpack 0.1\n"
 "Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
-"POT-Creation-Date: 2026-09-09 14:25\n"
+"POT-Creation-Date: 2026-12-23 10:41\n"
 "PO-Revision-Date: 2026-01-01 00:00+0000\n"
 "Last-Translator: JASP translators\n"
 "Language-Team: Dutch\n"
@@ -11,6 +11,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid ""
+"Cannot identify a unique interaction. Rename columns containing colons and "
+"select the interaction again."
+msgstr ""
 
 #, fuzzy
 msgid ""
@@ -24,6 +29,21 @@ msgid "Only two variables can be specified for the paired samples t-test."
 msgstr ""
 "Voor de t-toets voor gepaarde steekproeven kunnen slechts twee variabelen "
 "worden opgegeven."
+
+msgid ""
+"The paired differences have zero variance. Select a pair whose differences "
+"vary across observations."
+msgstr ""
+
+msgid ""
+"Complete separation. The predictors perfectly separate the two outcomes. "
+"Simplify the model."
+msgstr ""
+
+msgid ""
+"The logistic regression did not converge. Check for separation or simplify "
+"the model."
+msgstr ""
 
 msgid "The parameter estimation failed. Error message: %1$s"
 msgstr "De parameterschatting is mislukt. Foutmelding: %1$s"
@@ -251,7 +271,8 @@ msgstr "Log standaardhypothesen: bekijk BFs"
 msgid "Standard Hypotheses: View BFs"
 msgstr "Standaardhypothesen: bekijk BFs"
 
-msgid "H0 vs. H±)"
+#, fuzzy
+msgid "H0 vs. H±"
 msgstr "H0 vs. H±)"
 
 msgid "H± vs. H0"
@@ -268,6 +289,12 @@ msgstr "Beste vs. H+"
 
 msgid "difference"
 msgstr "verschil"
+
+#, fuzzy
+msgid "A log Bayes factor of zero indicates the best performing hypothesis."
+msgstr ""
+"Als een cel leeg is, is de hypothese in die kolom de best presterende "
+"hypothese."
 
 #, fuzzy
 msgid ""
