@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 10:16+0000\n"
+"PO-Revision-Date: 2027-01-02 11:00+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -210,16 +210,14 @@ msgstr "Likhet – komplexitet"
 msgid "Order-Complex"
 msgstr "Ordning – komplexitet"
 
-#, fuzzy
 msgid "Equal-Fit"
-msgstr "Lika"
+msgstr "Likhet – anpassning"
 
 msgid "Order-Fit"
 msgstr "Ordning – anpassning"
 
-#, fuzzy
 msgid "Equal-BF"
-msgstr "Lika"
+msgstr "Likhet – BF"
 
 msgid "Order-BF"
 msgstr "Ordning – BF"
@@ -233,9 +231,8 @@ msgstr "Posteriorsannolikhet"
 msgid "H"
 msgstr "H"
 
-#, fuzzy
 msgid "Estimates Table"
-msgstr "Skattningar"
+msgstr "Tabell över skattningar"
 
 msgid "%s%% CI"
 msgstr "%s %% KI"
@@ -268,9 +265,8 @@ msgstr ""
 msgid "Log Standard Hypotheses: View BFs"
 msgstr "Standardhypoteser: Logaritmerade Bayesfaktorer"
 
-#, fuzzy
 msgid "Standard Hypotheses: View BFs"
-msgstr "Standardhypoteser: Bayesfaktorer"
+msgstr "Standardhypoteser: visa Bayesfaktorer"
 
 msgid "H0 vs. H±"
 msgstr "H0 mot H±"
