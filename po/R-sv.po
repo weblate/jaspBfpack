@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 08:54+0000\n"
+"PO-Revision-Date: 2027-01-02 08:56+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -62,19 +62,14 @@ msgstr ""
 msgid "BFpack failed with the following error message: %1$s"
 msgstr ""
 
-#, fuzzy
 msgid "Posterior Probabilities of the Standard Hypotheses"
-msgstr ""
-"Rita upp priorsannolikheter och posteriorsannolikheter för de manuella "
-"hypoteserna."
+msgstr "Standardhypotesernas posteriorsannolikheter"
 
-#, fuzzy
 msgid "Equal Variances"
-msgstr "H0: Lika varianser"
+msgstr "Lika varianser"
 
-#, fuzzy
 msgid "Unequal Variances"
-msgstr "H±: Olika varianser"
+msgstr "Olika varianser"
 
 msgid "Pr(H0|Data)"
 msgstr ""
@@ -124,18 +119,14 @@ msgstr ""
 msgid "Posterior Probabilities for Main Effects"
 msgstr ""
 
-#, fuzzy
 msgid "Pr(No effect)"
-msgstr "Ingen huvudeffekt"
+msgstr "Pr(Ingen effekt)"
 
 msgid "Pr(Full Model)"
 msgstr ""
 
-#, fuzzy
 msgid "Prior probabilities of the main effects: %1$s."
-msgstr ""
-"Rita upp priorsannolikheter och posteriorsannolikheter för de manuella "
-"hypoteserna."
+msgstr "Priorsannolikheter för huvudeffekterna: %1$s."
 
 msgid "Posterior Probabilities for Interaction Effects"
 msgstr ""
@@ -143,13 +134,11 @@ msgstr ""
 msgid "Pr(Full model)"
 msgstr ""
 
-#, fuzzy
 msgid "Prior probabilities of the interaction effects: %1$s."
-msgstr "Priorvikt för hypotesen att en interaktionseffekt saknas."
+msgstr "Priorsannolikheter för interaktionseffekterna: %1$s."
 
-#, fuzzy
 msgid "Manual Hypotheses Legend"
-msgstr "Diagram över manuella hypoteser"
+msgstr "Förklaring av manuella hypoteser"
 
 #, fuzzy
 msgid "Hypothesis"
@@ -182,13 +171,11 @@ msgstr ""
 msgid "P(H|Data)"
 msgstr ""
 
-#, fuzzy
 msgid "Log BFs: Manual Hypotheses"
-msgstr "Diagram över manuella hypoteser"
+msgstr "Logaritmerade Bayesfaktorer: Manuella hypoteser"
 
-#, fuzzy
 msgid "BFs: Manual Hypotheses"
-msgstr "Diagram över manuella hypoteser"
+msgstr "Bayesfaktorer: Manuella hypoteser"
 
 msgid "Equal-Complex"
 msgstr ""
@@ -249,9 +236,8 @@ msgid ""
 "credible interval with a noninformative Jeffrey's prior."
 msgstr ""
 
-#, fuzzy
 msgid "Log Standard Hypotheses: View BFs"
-msgstr "Standardhypoteser: Bayesfaktorer"
+msgstr "Standardhypoteser: Logaritmerade Bayesfaktorer"
 
 #, fuzzy
 msgid "Standard Hypotheses: View BFs"
@@ -284,9 +270,8 @@ msgid ""
 "hypothesis."
 msgstr ""
 
-#, fuzzy
 msgid "Prior and Posterior Probabilities"
-msgstr "Diagram över prior- och posteriorfördelning"
+msgstr "Priorsannolikheter och posteriorsannolikheter"
 
 msgid "Prior Probabilities"
 msgstr ""
