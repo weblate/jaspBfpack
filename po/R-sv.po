@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 09:16+0000\n"
+"PO-Revision-Date: 2027-01-02 10:11+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -250,7 +250,7 @@ msgid "Mean"
 msgstr "Medelvärde"
 
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgid "The uncertainty interval is a central credible interval."
 msgstr "Osäkerhetsintervallet är ett centralt trovärdighetsintervall."
@@ -315,10 +315,10 @@ msgid "Posterior Distribution"
 msgstr "Posteriorfördelning"
 
 msgid "Prior"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgid "Posterior"
-msgstr ""
+msgstr "Posteriorfördelning"
 
 msgid "ρ"
 msgstr "ρ"
