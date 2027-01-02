@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 11:00+0000\n"
+"PO-Revision-Date: 2027-01-02 11:17+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -283,7 +283,6 @@ msgstr "Bästa hypotesen mot H-"
 msgid "Best vs. H+"
 msgstr "Bästa hypotesen mot H+"
 
-#, fuzzy
 msgid "difference"
 msgstr "skillnad"
 
@@ -319,7 +318,6 @@ msgstr "Posteriorfördelning"
 msgid "ρ"
 msgstr "ρ"
 
-#, fuzzy
 msgid "Traceplot"
 msgstr "Spårdiagram"
 
