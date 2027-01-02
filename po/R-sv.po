@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-01 06:37+0000\n"
+"PO-Revision-Date: 2027-01-02 06:18+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -225,7 +225,7 @@ msgid "Estimates Table"
 msgstr "Skattningar"
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s %% KI"
 
 msgid "%s Lower Bound"
 msgstr ""
@@ -234,7 +234,7 @@ msgid "%s Upper Bound"
 msgstr ""
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "Median"
 msgstr ""
