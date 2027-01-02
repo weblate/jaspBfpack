@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 11:17+0000\n"
+"PO-Revision-Date: 2027-01-02 11:24+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -310,7 +310,7 @@ msgid "Posterior Distribution"
 msgstr "Posteriorfördelning"
 
 msgid "Prior"
-msgstr "Priorfördelning"
+msgstr "Prior"
 
 msgid "Posterior"
 msgstr "Posteriorfördelning"
