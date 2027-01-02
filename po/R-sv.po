@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 08:58+0000\n"
+"PO-Revision-Date: 2027-01-02 09:03+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -18,11 +18,15 @@ msgid ""
 "Cannot identify a unique interaction. Rename columns containing colons and "
 "select the interaction again."
 msgstr ""
+"Ingen entydig interaktion kan identifieras. Byt namn på kolumner som "
+"innehåller kolon och välj interaktionen igen."
 
 msgid ""
 "BFpack does not accept factor levels that contain spaces. Please remove the "
 "spaces from your factor levels to continue."
 msgstr ""
+"BFpack godtar inte faktornivåer som innehåller blanksteg. Ta bort "
+"blankstegen i faktornivåernas namn för att fortsätta."
 
 msgid "Only two variables can be specified for the paired samples t-test."
 msgstr "Endast två variabler kan anges för t-testet för parade stickprov."
@@ -31,36 +35,47 @@ msgid ""
 "The paired differences have zero variance. Select a pair whose differences "
 "vary across observations."
 msgstr ""
+"De parade differenserna har variansen noll. Välj ett par vars differenser "
+"varierar mellan observationerna."
 
 msgid ""
 "Complete separation. The predictors perfectly separate the two outcomes. "
 "Simplify the model."
 msgstr ""
+"Fullständig separation. Prediktorerna skiljer de två utfallen åt perfekt. "
+"Förenkla modellen."
 
 msgid ""
 "The logistic regression did not converge. Check for separation or simplify "
 "the model."
 msgstr ""
+"Den logistiska regressionen konvergerade inte. Kontrollera om separation "
+"förekommer eller förenkla modellen."
 
 msgid "The parameter estimation failed. Error message: %1$s"
-msgstr ""
+msgstr "Parameterskattningen misslyckades. Felmeddelande: %1$s"
 
 msgid "Could not extract parameter names. Error message: %1$s"
-msgstr ""
+msgstr "Parameternamnen kunde inte hämtas. Felmeddelande: %1$s"
 
 msgid ""
 "BFpack does not accept factor levels that start with a number. Please remove "
 "the numbers from your factor levels to continue."
 msgstr ""
+"BFpack godtar inte faktornivåer som börjar med en siffra. Ta bort de "
+"inledande siffrorna i faktornivåernas namn för att fortsätta."
 
 msgid ""
 "BFpack failed because of an issue with the specification of the manual "
 "hypotheses. Please check that you specified them correctly. You should then "
 "refresh the analysis."
 msgstr ""
+"BFpack misslyckades på grund av ett problem med de manuella hypotesernas "
+"specifikation. Kontrollera att hypoteserna är korrekt angivna och uppdatera "
+"sedan analysen."
 
 msgid "BFpack failed with the following error message: %1$s"
-msgstr ""
+msgstr "BFpack misslyckades med följande felmeddelande: %1$s"
 
 msgid "Posterior Probabilities of the Standard Hypotheses"
 msgstr "Standardhypotesernas posteriorsannolikheter"
@@ -72,25 +87,25 @@ msgid "Unequal Variances"
 msgstr "Olika varianser"
 
 msgid "Pr(H0|Data)"
-msgstr ""
+msgstr "Pr(H0|Data)"
 
 msgid "Pr(H±|Data)"
-msgstr ""
+msgstr "Pr(H±|Data)"
 
 msgid "Pr(H-|Data)"
-msgstr ""
+msgstr "Pr(H-|Data)"
 
 msgid "Pr(H+|Data)"
-msgstr ""
+msgstr "Pr(H+|Data)"
 
 msgid "%1$sGroup %2$s corresponds to level %3$s in variable %4$s."
-msgstr ""
+msgstr "%1$sGrupp %2$s motsvarar nivån %3$s i variabeln %4$s."
 
 msgid "Prior probabilities of hypotheses H0 and H±:"
-msgstr ""
+msgstr "Priorsannolikheter för hypoteserna H0 och H±:"
 
 msgid "Prior probabilities of hypotheses H0, H- and H+:"
-msgstr ""
+msgstr "Priorsannolikheter för hypoteserna H0, H- och H+:"
 
 msgid ""
 "R-hat values for the posterior samples of the correlation coefficients are "
@@ -103,6 +118,12 @@ msgid ""
 "                                           The following variables have R-"
 "hat > 1.05: %1$s."
 msgstr ""
+"R-hattvärdena för de posteriora samplen av korrelationskoefficienterna är "
+"större än 1,05.\n"
+"Detta tyder på att kedjorna inte har konvergerat tillräckligt väl.\n"
+"Om du använde samplingsmetoden LD kan du försöka minska skalfaktorn (nugget) "
+"eller köra kedjorna med fler iterationer.\n"
+"Följande variabler har R-hatt > 1,05: %1$s."
 
 msgid ""
 "The multivariate R-hat value is larger than 1.05, indicating that the chains "
@@ -110,29 +131,35 @@ msgid ""
 "                              If you used the 'LD' sampling method try "
 "decreasing the nugget parameter or running the chains for more iterations."
 msgstr ""
+"Det multivariata R-hattvärdet är större än 1,05, vilket tyder på att "
+"kedjorna inte har konvergerat tillräckligt väl.\n"
+"Om du använde samplingsmetoden LD kan du försöka minska skalfaktorn (nugget) "
+"eller köra kedjorna med fler iterationer."
 
 msgid ""
 "The number of factor levels in the grouping is greater than 2.\n"
 "                                         Only the first two levels were used."
 msgstr ""
+"Gruppvariabeln har fler än två faktornivåer.\n"
+"Endast de två första nivåerna användes."
 
 msgid "Posterior Probabilities for Main Effects"
-msgstr ""
+msgstr "Huvudeffekternas posteriorsannolikheter"
 
 msgid "Pr(No effect)"
 msgstr "Pr(Ingen effekt)"
 
 msgid "Pr(Full Model)"
-msgstr ""
+msgstr "Pr(Fullständig modell)"
 
 msgid "Prior probabilities of the main effects: %1$s."
 msgstr "Priorsannolikheter för huvudeffekterna: %1$s."
 
 msgid "Posterior Probabilities for Interaction Effects"
-msgstr ""
+msgstr "Interaktionseffekternas posteriorsannolikheter"
 
 msgid "Pr(Full model)"
-msgstr ""
+msgstr "Pr(Fullständig modell)"
 
 msgid "Prior probabilities of the interaction effects: %1$s."
 msgstr "Priorsannolikheter för interaktionseffekterna: %1$s."
@@ -144,16 +171,16 @@ msgid "Hypothesis"
 msgstr "Hypotes"
 
 msgid "Check the 'Include' box to test the hypothesis."
-msgstr ""
+msgstr "Markera rutan ”Ta med” för att testa hypotesen."
 
 msgid "H%i"
 msgstr ""
 
 msgid "Evidence Matrix (log BFs)"
-msgstr ""
+msgstr "Evidensmatris (logaritmerade Bayesfaktorer)"
 
 msgid "Evidence Matrix (BFs)"
-msgstr ""
+msgstr "Evidensmatris (Bayesfaktorer)"
 
 msgid "H1"
 msgstr "H1"
@@ -162,12 +189,14 @@ msgid ""
 "The BFs are to be interpreted as the hypotheses in rows over the hypotheses "
 "in columns."
 msgstr ""
+"Bayesfaktorerna jämför hypotesen på raden med hypotesen i kolumnen, med "
+"radhypotesen i täljaren och kolumnhypotesen i nämnaren."
 
 msgid "Posterior Model Probability"
-msgstr ""
+msgstr "Posterior modellsannolikhet"
 
 msgid "P(H|Data)"
-msgstr ""
+msgstr "P(H|Data)"
 
 msgid "Log BFs: Manual Hypotheses"
 msgstr "Logaritmerade Bayesfaktorer: Manuella hypoteser"
@@ -176,24 +205,24 @@ msgid "BFs: Manual Hypotheses"
 msgstr "Bayesfaktorer: Manuella hypoteser"
 
 msgid "Equal-Complex"
-msgstr ""
+msgstr "Likhet – komplexitet"
 
 msgid "Order-Complex"
-msgstr ""
+msgstr "Ordning – komplexitet"
 
 #, fuzzy
 msgid "Equal-Fit"
 msgstr "Lika"
 
 msgid "Order-Fit"
-msgstr ""
+msgstr "Ordning – anpassning"
 
 #, fuzzy
 msgid "Equal-BF"
 msgstr "Lika"
 
 msgid "Order-BF"
-msgstr ""
+msgstr "Ordning – BF"
 
 msgid "BF"
 msgstr ""
@@ -212,10 +241,10 @@ msgid "%s%% CI"
 msgstr "%s %% KI"
 
 msgid "%s Lower Bound"
-msgstr ""
+msgstr "%s, nedre gräns"
 
 msgid "%s Upper Bound"
-msgstr ""
+msgstr "%s, övre gräns"
 
 msgid "Mean"
 msgstr "Medelvärde"
@@ -224,15 +253,17 @@ msgid "Median"
 msgstr ""
 
 msgid "The uncertainty interval is a central credible interval."
-msgstr ""
+msgstr "Osäkerhetsintervallet är ett centralt trovärdighetsintervall."
 
 msgid "The uncertainty interval is a frequentist confidence interval."
-msgstr ""
+msgstr "Osäkerhetsintervallet är ett frekventistiskt konfidensintervall."
 
 msgid ""
 "The uncertainty interval is a frequentist confidence interval as well as a "
 "credible interval with a noninformative Jeffrey's prior."
 msgstr ""
+"Osäkerhetsintervallet är ett frekventistiskt konfidensintervall och "
+"samtidigt ett trovärdighetsintervall med en icke-informativ Jeffreysprior."
 
 msgid "Log Standard Hypotheses: View BFs"
 msgstr "Standardhypoteser: Logaritmerade Bayesfaktorer"
@@ -242,19 +273,19 @@ msgid "Standard Hypotheses: View BFs"
 msgstr "Standardhypoteser: Bayesfaktorer"
 
 msgid "H0 vs. H±"
-msgstr ""
+msgstr "H0 mot H±"
 
 msgid "H± vs. H0"
-msgstr ""
+msgstr "H± mot H0"
 
 msgid "Best vs. H0"
-msgstr ""
+msgstr "Bästa hypotesen mot H0"
 
 msgid "Best vs. H-"
-msgstr ""
+msgstr "Bästa hypotesen mot H-"
 
 msgid "Best vs. H+"
-msgstr ""
+msgstr "Bästa hypotesen mot H+"
 
 #, fuzzy
 msgid "difference"
@@ -262,17 +293,20 @@ msgstr "skillnad"
 
 msgid "A log Bayes factor of zero indicates the best performing hypothesis."
 msgstr ""
+"En logaritmerad Bayesfaktor på noll anger den bäst presterande hypotesen."
 
 msgid ""
 "If a cell is empty the hypothesis in that column is the best performing "
 "hypothesis."
 msgstr ""
+"En tom cell anger att hypotesen i den kolumnen är den bäst presterande "
+"hypotesen."
 
 msgid "Prior and Posterior Probabilities"
 msgstr "Priorsannolikheter och posteriorsannolikheter"
 
 msgid "Prior Probabilities"
-msgstr ""
+msgstr "Priorsannolikheter"
 
 msgid "Posterior Probabilities"
 msgstr ""
