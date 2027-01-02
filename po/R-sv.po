@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 09:03+0000\n"
+"PO-Revision-Date: 2027-01-02 09:16+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -174,7 +174,7 @@ msgid "Check the 'Include' box to test the hypothesis."
 msgstr "Markera rutan ”Ta med” för att testa hypotesen."
 
 msgid "H%i"
-msgstr ""
+msgstr "H%i"
 
 msgid "Evidence Matrix (log BFs)"
 msgstr "Evidensmatris (logaritmerade Bayesfaktorer)"
@@ -225,10 +225,10 @@ msgid "Order-BF"
 msgstr "Ordning – BF"
 
 msgid "BF"
-msgstr ""
+msgstr "BF"
 
 msgid "Posterior Probability"
-msgstr ""
+msgstr "Posteriorsannolikhet"
 
 msgid "H"
 msgstr ""
@@ -312,7 +312,7 @@ msgid "Posterior Probabilities"
 msgstr ""
 
 msgid "Posterior Distribution"
-msgstr ""
+msgstr "Posteriorfördelning"
 
 msgid "Prior"
 msgstr ""
@@ -320,7 +320,6 @@ msgstr ""
 msgid "Posterior"
 msgstr ""
 
-#, fuzzy
 msgid "ρ"
 msgstr "ρ"
 
@@ -329,7 +328,7 @@ msgid "Traceplot"
 msgstr "Spårdiagram"
 
 msgid "x"
-msgstr ""
+msgstr "x"
 
 msgid "Iterations"
 msgstr "Iterationer"
