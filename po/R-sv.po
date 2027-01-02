@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 10:11+0000\n"
+"PO-Revision-Date: 2027-01-02 10:16+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -231,7 +231,7 @@ msgid "Posterior Probability"
 msgstr "Posteriorsannolikhet"
 
 msgid "H"
-msgstr ""
+msgstr "H"
 
 #, fuzzy
 msgid "Estimates Table"
@@ -309,7 +309,7 @@ msgid "Prior Probabilities"
 msgstr "Priorsannolikheter"
 
 msgid "Posterior Probabilities"
-msgstr ""
+msgstr "Posteriora sannolikheter"
 
 msgid "Posterior Distribution"
 msgstr "Posteriorfördelning"
