@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 06:18+0000\n"
+"PO-Revision-Date: 2027-01-02 08:54+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -24,9 +24,8 @@ msgid ""
 "spaces from your factor levels to continue."
 msgstr ""
 
-#, fuzzy
 msgid "Only two variables can be specified for the paired samples t-test."
-msgstr "Tilldela en kontinuerlig variabel för t-testet för ett stickprov."
+msgstr "Endast två variabler kan anges för t-testet för parade stickprov."
 
 msgid ""
 "The paired differences have zero variance. Select a pair whose differences "
