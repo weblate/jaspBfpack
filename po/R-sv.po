@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 03:51\n"
-"PO-Revision-Date: 2027-01-02 08:56+0000\n"
+"PO-Revision-Date: 2027-01-02 08:58+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbfpack-"
@@ -140,9 +140,8 @@ msgstr "Priorsannolikheter för interaktionseffekterna: %1$s."
 msgid "Manual Hypotheses Legend"
 msgstr "Förklaring av manuella hypoteser"
 
-#, fuzzy
 msgid "Hypothesis"
-msgstr "Hypoteser"
+msgstr "Hypotes"
 
 msgid "Check the 'Include' box to test the hypothesis."
 msgstr ""
@@ -156,9 +155,8 @@ msgstr ""
 msgid "Evidence Matrix (BFs)"
 msgstr ""
 
-#, fuzzy
 msgid "H1"
-msgstr "H%1:"
+msgstr "H1"
 
 msgid ""
 "The BFs are to be interpreted as the hypotheses in rows over the hypotheses "
@@ -299,9 +297,8 @@ msgstr "Spårdiagram"
 msgid "x"
 msgstr ""
 
-#, fuzzy
 msgid "Iterations"
-msgstr "Interaktionstermer"
+msgstr "Iterationer"
 
 #~ msgctxt "Description|"
 #~ msgid "BFpack"
